@@ -1,7 +1,7 @@
 {
-  "source_commit": "828617a1d6ab69e39b8ecb3f67196c0144d9b4ee",
+  "source_commit": "a64caf90ef886d930286200be5c5245d878adda0",
   "version": "4.5.0-rc.1",
-  "prepared_actual": "2026-11-29T16:46:33.498933+00:00",
+  "prepared_actual": "2026-11-29T16:54:01.408910+00:00",
   "public": {
     "included": "runtime JavaScript/HTML/CSS/configuration, selected image/audio/font binaries, license notices, deployment workflow and minimal provenance",
     "excluded": [
@@ -27,7 +27,7 @@
     {
       "path": "README.md",
       "bytes": 541,
-      "sha256": "89728623b7caf788ec8d351afb74287ba1da8377c3408ed361b4374f88fc47ef"
+      "sha256": "09b968645326bf3986c75cc489c31313129178fc87f87338a8b50321a76515f1"
     },
     {
       "path": "app.js",
@@ -2312,7 +2312,7 @@
     {
       "path": "build-info.json",
       "bytes": 320,
-      "sha256": "061041e6a90591dcc5d7f16b792040e3d08a7799c348839f04e07bcf8b90bd05"
+      "sha256": "10f98c1c8a8a7fd8b8cadbd7ad0b14d26c869971387c2373cab556e534984b83"
     },
     {
       "path": "engine.js",
@@ -2396,8 +2396,8 @@
     },
     {
       "path": "volume.js",
-      "bytes": 28685,
-      "sha256": "6dc325fedb8a4734cfd3e8b493823ebbf3f1d13343acabd9ae36e785176cb4f2"
+      "bytes": 28714,
+      "sha256": "0b834402186a1dcbf48de0e80ccf213c977d1c41317f73e7f007c1934a5e871c"
     },
     {
       "path": "world-scale.js",
@@ -2405,7 +2405,7 @@
       "sha256": "89fd66ef59bb13124951a0cfe5437025b2efec0af1682363e6c3faa3b0b0e29d"
     }
   ],
-  "total_bytes": 20458979,
+  "total_bytes": 20459008,
   "uploaded": false,
   "pages_url": null,
   "real_browser_phone_mainland_wechat": "not_tested"

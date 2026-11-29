@@ -1,6 +1,6 @@
 {
   "version": "4.5.0-rc.1",
-  "source_commit": "828617a1d6ab69e39b8ecb3f67196c0144d9b4ee",
+  "source_commit": "a64caf90ef886d930286200be5c5245d878adda0",
   "deployment": "runtime-only GitHub Pages; public files and client-side code are publicly downloadable",
   "testing": "See corresponding private Release test evidence; no claim of real-phone, mainland or WeChat verification"
 }
