@@ -1,6 +1,7 @@
 {
   "version": "4.5.0-rc.1",
-  "source_commit": "a64caf90ef886d930286200be5c5245d878adda0",
+  "source_commit": "efca7b82b34c335edc592c5f305d69e1a391b8aa",
+  "runtime_prefix": "game/efca7b82b34c335edc592c5f305d69e1a391b8aa/",
   "deployment": "runtime-only GitHub Pages; public files and client-side code are publicly downloadable",
   "testing": "See corresponding private Release test evidence; no claim of real-phone, mainland or WeChat verification"
 }
