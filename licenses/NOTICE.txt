@@ -1,0 +1,4 @@
+SLICE runtime distribution. Game art is generated for this project; no general reuse license is granted.
+Liansheng Lingguangti subset: Copyright 2026 Liansheng and upstream Arphic contributors; Arphic Public License texts included. Font subset modified for game character coverage using fontTools.
+ZRTW Spirinotes by ZRTW / Typetasty: embedded with authorization confirmed by the project owner. This does not grant others an independent font reuse license.
+Sound recording contributions: levypeck (Freesound 593682), qubodup (87507), thomas_tamica (476275), SamuelGremaud (572433), CC0 1.0. Other game sound layers and BGM created for the project.

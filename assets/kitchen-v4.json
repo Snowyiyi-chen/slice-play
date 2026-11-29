@@ -1,0 +1,563 @@
+{
+  "boards": [
+    {
+      "id": "board_short_handle_wood",
+      "label": "短柄木板",
+      "status": "preserve",
+      "design": "保留原版外观、ID和缩略图；补板面可用区配置",
+      "reference": null,
+      "cutZonePolygon": [
+        [
+          0.17,
+          0.2
+        ],
+        [
+          0.88,
+          0.2
+        ],
+        [
+          0.94,
+          0.74
+        ],
+        [
+          0.18,
+          0.78
+        ]
+      ],
+      "visualBounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "board_pale_oval",
+      "label": "浅木椭圆板",
+      "status": "preserve",
+      "design": "保留原版外观、ID和缩略图；补板面可用区配置",
+      "reference": null,
+      "cutZonePolygon": [
+        [
+          0.17,
+          0.2
+        ],
+        [
+          0.88,
+          0.2
+        ],
+        [
+          0.94,
+          0.74
+        ],
+        [
+          0.18,
+          0.78
+        ]
+      ],
+      "visualBounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "board_bear_wood",
+      "label": "小熊木板",
+      "status": "new",
+      "design": "浅棕木色、熊耳外轮廓与边缘小熊脸；横向工作面加宽，脸放上缘，不占切割区域",
+      "reference": "references/tools/01_bear_board.jpg",
+      "cutZonePolygon": [
+        [
+          0.17,
+          0.2
+        ],
+        [
+          0.88,
+          0.2
+        ],
+        [
+          0.94,
+          0.74
+        ],
+        [
+          0.18,
+          0.78
+        ]
+      ],
+      "visualBounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "board_aqua",
+      "label": "薄荷蓝板",
+      "status": "new",
+      "design": "蓝绿色圆角长方塑料板、细微哑光质感、可有小挂孔；不透明板面",
+      "reference": "references/tools/02_aqua_board_scene.jpg",
+      "cutZonePolygon": [
+        [
+          0.17,
+          0.2
+        ],
+        [
+          0.88,
+          0.2
+        ],
+        [
+          0.94,
+          0.74
+        ],
+        [
+          0.18,
+          0.78
+        ]
+      ],
+      "visualBounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "board_walnut",
+      "label": "胡桃木板",
+      "status": "new",
+      "design": "深胡桃木横向圆角长方板，浅浅外围凹槽，木纹克制；制作方补充",
+      "reference": null,
+      "cutZonePolygon": [
+        [
+          0.17,
+          0.2
+        ],
+        [
+          0.88,
+          0.2
+        ],
+        [
+          0.94,
+          0.74
+        ],
+        [
+          0.18,
+          0.78
+        ]
+      ],
+      "visualBounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "board_cream",
+      "label": "奶油小方板",
+      "status": "new",
+      "design": "中性奶油白塑料板，圆润横向长方轮廓、小挂孔，可加细淡紫边缘；制作方补充",
+      "reference": null,
+      "cutZonePolygon": [
+        [
+          0.17,
+          0.2
+        ],
+        [
+          0.88,
+          0.2
+        ],
+        [
+          0.94,
+          0.74
+        ],
+        [
+          0.18,
+          0.78
+        ]
+      ],
+      "visualBounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    }
+  ],
+  "knives": [
+    {
+      "id": "knife_navy_chef",
+      "label": "深蓝柄厨师刀",
+      "status": "preserve",
+      "design": "保留原版平放外观与ID；为同一把刀补立起的切割姿态，不更换刀型",
+      "reference": null,
+      "handleSplit": 0.62,
+      "handleBounds": [
+        0.21081081081081082,
+        0.62,
+        0.8432432432432433,
+        1
+      ],
+      "edgeAnchor": [
+        0.15,
+        0.5
+      ],
+      "handleHitPolygon": [
+        [
+          0.21081081081081082,
+          0.62
+        ],
+        [
+          0.8432432432432433,
+          0.62
+        ],
+        [
+          0.8432432432432433,
+          1
+        ],
+        [
+          0.21081081081081082,
+          1
+        ]
+      ],
+      "restOffset": [
+        0,
+        -10
+      ],
+      "contactOffset": [
+        0,
+        11
+      ],
+      "uprightRepresentation": "2.5D blade-only projection, separate full-volume grip"
+    },
+    {
+      "id": "knife_wood_cleaver",
+      "label": "木柄中式菜刀",
+      "status": "preserve",
+      "design": "保留原版平放外观与ID；为同一把刀补立起的切割姿态，不更换刀型",
+      "reference": null,
+      "handleSplit": 0.61,
+      "handleBounds": [
+        0.3501577287066246,
+        0.61,
+        0.7476340694006309,
+        1
+      ],
+      "edgeAnchor": [
+        0.15,
+        0.5
+      ],
+      "handleHitPolygon": [
+        [
+          0.3501577287066246,
+          0.61
+        ],
+        [
+          0.7476340694006309,
+          0.61
+        ],
+        [
+          0.7476340694006309,
+          1
+        ],
+        [
+          0.3501577287066246,
+          1
+        ]
+      ],
+      "restOffset": [
+        0,
+        -10
+      ],
+      "contactOffset": [
+        0,
+        11
+      ],
+      "uprightRepresentation": "2.5D blade-only projection, separate full-volume grip"
+    },
+    {
+      "id": "knife_orange_paring",
+      "label": "橙柄水果刀",
+      "status": "new",
+      "design": "短银灰刃、橙色圆润柄、三枚小铆钉；去掉原参考粗黑轮廓线",
+      "reference": "references/tools/03_orange_paring_knife.jpg",
+      "handleSplit": 0.55,
+      "handleBounds": [
+        0.006535947712418301,
+        0.55,
+        0.803921568627451,
+        1
+      ],
+      "edgeAnchor": [
+        0.15,
+        0.5
+      ],
+      "handleHitPolygon": [
+        [
+          0.006535947712418301,
+          0.55
+        ],
+        [
+          0.803921568627451,
+          0.55
+        ],
+        [
+          0.803921568627451,
+          1
+        ],
+        [
+          0.006535947712418301,
+          1
+        ]
+      ],
+      "restOffset": [
+        0,
+        -10
+      ],
+      "contactOffset": [
+        0,
+        11
+      ],
+      "uprightRepresentation": "2.5D blade-only projection, separate full-volume grip"
+    },
+    {
+      "id": "knife_orange_chef",
+      "label": "橙木柄主厨刀",
+      "status": "new",
+      "design": "橙木柄、两枚浅色铆钉、适中宽度主厨刀刃；不要护手横挡、匕首轮廓",
+      "reference": "references/tools/04_orange_wood_knife.jpg",
+      "handleSplit": 0.65,
+      "handleBounds": [
+        0.07926829268292683,
+        0.65,
+        0.6707317073170732,
+        1
+      ],
+      "edgeAnchor": [
+        0.15,
+        0.5
+      ],
+      "handleHitPolygon": [
+        [
+          0.07926829268292683,
+          0.65
+        ],
+        [
+          0.6707317073170732,
+          0.65
+        ],
+        [
+          0.6707317073170732,
+          1
+        ],
+        [
+          0.07926829268292683,
+          1
+        ]
+      ],
+      "restOffset": [
+        0,
+        -10
+      ],
+      "contactOffset": [
+        0,
+        11
+      ],
+      "uprightRepresentation": "2.5D blade-only projection, separate full-volume grip"
+    },
+    {
+      "id": "knife_bread",
+      "label": "修长面包刀",
+      "status": "new",
+      "design": "细长圆头刃面、克制浅锯齿、浅灰棕或木色柄；不附带人物，快切模型支持轻微往复拖切",
+      "reference": "references/tools/05_bread_knife_scene.jpg",
+      "handleSplit": 0.68,
+      "handleBounds": [
+        0.0,
+        0.68,
+        0.8803418803418803,
+        1
+      ],
+      "edgeAnchor": [
+        0.15,
+        0.5
+      ],
+      "handleHitPolygon": [
+        [
+          0.0,
+          0.68
+        ],
+        [
+          0.8803418803418803,
+          0.68
+        ],
+        [
+          0.8803418803418803,
+          1
+        ],
+        [
+          0.0,
+          1
+        ]
+      ],
+      "restOffset": [
+        0,
+        -10
+      ],
+      "contactOffset": [
+        0,
+        11
+      ],
+      "uprightRepresentation": "2.5D blade-only projection, separate full-volume grip"
+    },
+    {
+      "id": "knife_cream_santoku",
+      "label": "奶白柄三德刀",
+      "status": "new",
+      "design": "奶白短圆柄、银灰宽刃、刀尖圆滑下弯；细淡紫尾帽，制作方补充",
+      "reference": null,
+      "handleSplit": 0.62,
+      "handleBounds": [
+        0.046875,
+        0.62,
+        0.7395833333333334,
+        1
+      ],
+      "edgeAnchor": [
+        0.15,
+        0.5
+      ],
+      "handleHitPolygon": [
+        [
+          0.046875,
+          0.62
+        ],
+        [
+          0.7395833333333334,
+          0.62
+        ],
+        [
+          0.7395833333333334,
+          1
+        ],
+        [
+          0.046875,
+          1
+        ]
+      ],
+      "restOffset": [
+        0,
+        -10
+      ],
+      "contactOffset": [
+        0,
+        11
+      ],
+      "uprightRepresentation": "2.5D blade-only projection, separate full-volume grip"
+    }
+  ],
+  "cloths": [
+    {
+      "id": "cloth_blue_gingham",
+      "label": "晴空蓝格",
+      "status": "preserve_pattern",
+      "design": "保留原版图案、配色与ID，只统一织物质感",
+      "reference": null,
+      "repeatSize": 410,
+      "group": "格纹",
+      "thumb": "assets/cloths-s4/cloth_blue_gingham-thumb.webp",
+      "repeatAspect": 1.0
+    },
+    {
+      "id": "cloth_lilac_gingham",
+      "label": "淡紫细格",
+      "status": "preserve_pattern",
+      "design": "保留原版图案、配色与ID，只统一织物质感",
+      "reference": null,
+      "repeatSize": 410,
+      "group": "格纹",
+      "thumb": "assets/cloths-s4/cloth_lilac_gingham-thumb.webp",
+      "repeatAspect": 1.0
+    },
+    {
+      "id": "cloth_green_gingham",
+      "label": "豆绿方格",
+      "status": "new",
+      "design": "浅绿色和中性米白格子，细腻哑光织物",
+      "reference": "references/tablecloths/05_green_gingham.jpg",
+      "repeatSize": 410,
+      "group": "格纹",
+      "thumb": "assets/cloths-s4/cloth_green_gingham-thumb.webp",
+      "repeatAspect": 1.0105263157894737
+    },
+    {
+      "id": "cloth_blue_orange_stripe",
+      "label": "橘蓝条纹",
+      "status": "new",
+      "design": "浅蓝宽条、橙色细线、中性米白底，保留轻微手绘起伏",
+      "reference": "references/tablecloths/01_blue_orange_stripe.jpg",
+      "repeatSize": 410,
+      "group": "条纹",
+      "thumb": "assets/cloths-s4/cloth_blue_orange_stripe-thumb.webp",
+      "repeatAspect": 1.0
+    },
+    {
+      "id": "cloth_blue_green_stripe",
+      "label": "湖绿条纹",
+      "status": "new",
+      "design": "浅蓝宽条、绿细线、中性米白底",
+      "reference": "references/tablecloths/02_blue_green_stripe.jpg",
+      "repeatSize": 410,
+      "group": "条纹",
+      "thumb": "assets/cloths-s4/cloth_blue_green_stripe-thumb.webp",
+      "repeatAspect": 1.0
+    },
+    {
+      "id": "cloth_rainbow_stripe",
+      "label": "糖果细条",
+      "status": "new",
+      "design": "米白底，绿、浅蓝、黄、薄荷、粉等细条纹，间距有秩序",
+      "reference": "references/tablecloths/06_rainbow_thin_stripe.jpg",
+      "repeatSize": 410,
+      "group": "条纹",
+      "thumb": "assets/cloths-s4/cloth_rainbow_stripe-thumb.webp",
+      "repeatAspect": 1.0
+    },
+    {
+      "id": "cloth_lime_dots",
+      "label": "柠黄彩点",
+      "status": "new",
+      "design": "黄绿底、棕／蓝绿／橄榄色较大圆点，保持复古配色，按游戏场景校准点径",
+      "reference": "references/tablecloths/03_lime_multicolor_dots.jpg",
+      "repeatSize": 410,
+      "group": "波点",
+      "thumb": "assets/cloths-s4/cloth_lime_dots-thumb.webp",
+      "repeatAspect": 0.9433333333333334
+    },
+    {
+      "id": "cloth_green_blue_dots",
+      "label": "芽绿蓝点",
+      "status": "new",
+      "design": "绿底、小蓝点，间距疏朗",
+      "reference": "references/tablecloths/04_green_blue_dots.jpg",
+      "repeatSize": 410,
+      "group": "波点",
+      "thumb": "assets/cloths-s4/cloth_green_blue_dots-thumb.webp",
+      "repeatAspect": 1.0098684210526316
+    },
+    {
+      "id": "cloth_pink_dots",
+      "label": "莓粉圆点",
+      "status": "new",
+      "design": "粉底、红色波点，规则错列排列",
+      "reference": "references/tablecloths/07_pink_red_dots.jpg",
+      "repeatSize": 410,
+      "group": "波点",
+      "thumb": "assets/cloths-s4/cloth_pink_dots-thumb.webp",
+      "repeatAspect": 0.9516129032258065
+    }
+  ]
+}

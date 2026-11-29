@@ -1,0 +1,2412 @@
+{
+  "source_commit": "828617a1d6ab69e39b8ecb3f67196c0144d9b4ee",
+  "version": "4.5.0-rc.1",
+  "prepared_actual": "2026-11-29T16:46:33.498933+00:00",
+  "public": {
+    "included": "runtime JavaScript/HTML/CSS/configuration, selected image/audio/font binaries, license notices, deployment workflow and minimal provenance",
+    "excluded": [
+      ".git and private history",
+      "originals masters",
+      "handoff documents and private discussions",
+      "test/debug evidence",
+      "old versions and Releases",
+      "credentials and source repository links"
+    ]
+  },
+  "files": [
+    {
+      "path": ".github/workflows/pages.yml",
+      "bytes": 675,
+      "sha256": "d247f73b1d0529c534ec506aad7eabed053d1e34d12981132fcc0b1609685900"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "README.md",
+      "bytes": 541,
+      "sha256": "89728623b7caf788ec8d351afb74287ba1da8377c3408ed361b4374f88fc47ef"
+    },
+    {
+      "path": "app.js",
+      "bytes": 39372,
+      "sha256": "201818b89c1c9c23c5238496700a0ecb11130b27b0f0fcb61098ba5b1df50b3b"
+    },
+    {
+      "path": "assets/audio-events-s2.json",
+      "bytes": 8062,
+      "sha256": "65a0ace6954568e5ef411868e71075cc8a8214e9085d8ac9e6887de44249bab3"
+    },
+    {
+      "path": "assets/audio-s2/blocked-0.mp3",
+      "bytes": 2238,
+      "sha256": "0648b2f26ff485473c3a71a39c2530ad7fe381b7618e6b1718045830ff81a50d"
+    },
+    {
+      "path": "assets/audio-s2/blocked-1.mp3",
+      "bytes": 2238,
+      "sha256": "2d12f8aa1267946c6140b2fb34aa35190a336c088e3db5c4cb653d678b56dd81"
+    },
+    {
+      "path": "assets/audio-s2/blocked-2.mp3",
+      "bytes": 2238,
+      "sha256": "beb6f93290db868978fdfd3f43670f36effe0d2a6aea24165f188ae0eec8ee24"
+    },
+    {
+      "path": "assets/audio-s2/bowl-drop-0.mp3",
+      "bytes": 3492,
+      "sha256": "aba3f1d86db3e483a8ec74d3af032013e0658752221fccacbe7c2350f1e7dea5"
+    },
+    {
+      "path": "assets/audio-s2/bowl-drop-1.mp3",
+      "bytes": 3492,
+      "sha256": "3db7f7b80fc2ddfc8d3d0e865f726b8d6475e6be4ef5bbc587fe6631a6c81f8e"
+    },
+    {
+      "path": "assets/audio-s2/bowl-drop-2.mp3",
+      "bytes": 3492,
+      "sha256": "6cad15f35d6fc84623478cd5bdb8e102328e419fba39fa7c2641de4857afba79"
+    },
+    {
+      "path": "assets/audio-s2/cut-around-0.mp3",
+      "bytes": 2551,
+      "sha256": "7ef1c637c3d4f7b7ce7247111b2fc434165f9d66d8ad8f2f0e2dfe4265db2047"
+    },
+    {
+      "path": "assets/audio-s2/cut-around-1.mp3",
+      "bytes": 2551,
+      "sha256": "6ca39a0b94f25999078ec60060871c6d29cc4d501a41e85948bed6c16593bf48"
+    },
+    {
+      "path": "assets/audio-s2/cut-around-2.mp3",
+      "bytes": 2865,
+      "sha256": "0b4056ba251c836208a4bb0bdd8c8dbb96f263a70b4e26d83a73c6760b0143fe"
+    },
+    {
+      "path": "assets/audio-s2/extract-0.mp3",
+      "bytes": 2865,
+      "sha256": "27c0ded412a92f8c61781a8beaf000c1547fd051f04bb919e260997aad4dc5c3"
+    },
+    {
+      "path": "assets/audio-s2/extract-1.mp3",
+      "bytes": 2865,
+      "sha256": "302356e49085cdaff8e97a5c78a510f7911c53541570391d21537b9249583240"
+    },
+    {
+      "path": "assets/audio-s2/extract-2.mp3",
+      "bytes": 2865,
+      "sha256": "d4db4a00ddc4faf589a4a26a8c17801e85a7b51f3c44fc8e650c5b7c26a40bc5"
+    },
+    {
+      "path": "assets/audio-s2/open-0.mp3",
+      "bytes": 3178,
+      "sha256": "1fa32edab99f31a3c40927074294434a1dbac59f50de2c7acf3d157a93cc1c58"
+    },
+    {
+      "path": "assets/audio-s2/open-1.mp3",
+      "bytes": 3178,
+      "sha256": "54f92fa58837bcac47dfda8b946d3619ffdffe774138298dd40894100456781d"
+    },
+    {
+      "path": "assets/audio-s2/open-2.mp3",
+      "bytes": 3492,
+      "sha256": "20295ab324120c1ad54a56cd8163bb2917f67959100811b219a0b97e3618238b"
+    },
+    {
+      "path": "assets/audio-s3/clean-airy_compress-0.mp3",
+      "bytes": 4119,
+      "sha256": "c69900b1d829dc35b6431cc7f9e010eba6a70bd8f0eda65d1dff1f5a3c3939d2"
+    },
+    {
+      "path": "assets/audio-s3/clean-airy_compress-1.mp3",
+      "bytes": 4119,
+      "sha256": "8b95234b67c18eba009fc2833e474a4c88e342b044c3028ef4bcb8e55894757e"
+    },
+    {
+      "path": "assets/audio-s3/clean-airy_compress-2.mp3",
+      "bytes": 4432,
+      "sha256": "49c31f550e105e38c0f4d29bd9f0a5abf54385f570c6fd6a764b204564382544"
+    },
+    {
+      "path": "assets/audio-s3/clean-board_plastic-0.mp3",
+      "bytes": 2238,
+      "sha256": "aaf35bcf57aeb9f76f926020172c25a143a10058950cc5100547cd7fc5d36fc7"
+    },
+    {
+      "path": "assets/audio-s3/clean-board_plastic-1.mp3",
+      "bytes": 2238,
+      "sha256": "4545cc9974873abfc638fa576ebd9caee14f663322728d9df8c171d251831833"
+    },
+    {
+      "path": "assets/audio-s3/clean-board_plastic-2.mp3",
+      "bytes": 2238,
+      "sha256": "e8d7ed2bc2ea24b3adce4009b7a535301e1b2916f8282bbf37b9257521b7170d"
+    },
+    {
+      "path": "assets/audio-s3/clean-board_wood-0.mp3",
+      "bytes": 2238,
+      "sha256": "62eafd5282afb45a8453452a99e5711216106ee17431664bf7b8894d4e1d62f5"
+    },
+    {
+      "path": "assets/audio-s3/clean-board_wood-1.mp3",
+      "bytes": 2238,
+      "sha256": "4aef15c5b5c5c473b9de9468ba07491048a0411e9048c74f9fd062690c89d141"
+    },
+    {
+      "path": "assets/audio-s3/clean-board_wood-2.mp3",
+      "bytes": 2551,
+      "sha256": "3298b444347e80f149d2d43132b9cdc5760dc1bfd5152dcd9c226ab57c6f3ec7"
+    },
+    {
+      "path": "assets/audio-s3/clean-creamy_split-0.mp3",
+      "bytes": 3805,
+      "sha256": "8a3c0ad1705a6484464252d40b6be5b0698e8c74d287f425cf46d12b76a4e424"
+    },
+    {
+      "path": "assets/audio-s3/clean-creamy_split-1.mp3",
+      "bytes": 4119,
+      "sha256": "7178988ef4c30376d6406582280f8e4abf9c8c416e88d803e567398d7a388518"
+    },
+    {
+      "path": "assets/audio-s3/clean-creamy_split-2.mp3",
+      "bytes": 4119,
+      "sha256": "ec48248ccdc79290b0da305d9db66ebd880f50a20374c9d8ac4281526f0a2789"
+    },
+    {
+      "path": "assets/audio-s3/clean-dense_soft-0.mp3",
+      "bytes": 3492,
+      "sha256": "03753ce617d5d66275aa5e881203a675e01759c1af0fe9b7e4a1f9b4be5152bb"
+    },
+    {
+      "path": "assets/audio-s3/clean-dense_soft-1.mp3",
+      "bytes": 3805,
+      "sha256": "1db91482f23a1effa306f3a8beeea56514af5ccad9f20beeb17c4679ee7f3051"
+    },
+    {
+      "path": "assets/audio-s3/clean-dense_soft-2.mp3",
+      "bytes": 3805,
+      "sha256": "9cdd9bedb2fb9602fdcc7240bf38d1a62390c0d8de06f12c187932d924bf008b"
+    },
+    {
+      "path": "assets/audio-s3/clean-dry_snap-0.mp3",
+      "bytes": 3178,
+      "sha256": "a20fa856aad87351ab46ba53be1a97b32f3a2cc10aeaa477f9e74b58a3eb64a0"
+    },
+    {
+      "path": "assets/audio-s3/clean-dry_snap-1.mp3",
+      "bytes": 3178,
+      "sha256": "5cd6b9822a9759cbe6423007d54586df64d5f38728df393db77eaa79d5e801b8"
+    },
+    {
+      "path": "assets/audio-s3/clean-dry_snap-2.mp3",
+      "bytes": 3178,
+      "sha256": "7024a2708632baf786d289fad31305ce48d140020b4b84309fc3778792ffc08a"
+    },
+    {
+      "path": "assets/audio-s3/clean-elastic_pull-0.mp3",
+      "bytes": 4746,
+      "sha256": "c29dcb0ca0936e1db9eb8b156e95cf656cfc3341cfbac4b462e87f47915284ee"
+    },
+    {
+      "path": "assets/audio-s3/clean-elastic_pull-1.mp3",
+      "bytes": 5059,
+      "sha256": "737d81347eca9f367d0e8d3a8dad9840153cfd3685e5fc03bf5641f5edc7ebf5"
+    },
+    {
+      "path": "assets/audio-s3/clean-elastic_pull-2.mp3",
+      "bytes": 5373,
+      "sha256": "766f06ed338fbf0d4727762af2e1ebd39dc400234b1cea69724fe19f4725b73b"
+    },
+    {
+      "path": "assets/audio-s3/clean-fiber_shear-0.mp3",
+      "bytes": 4432,
+      "sha256": "ae598386ba1ac80c0064c3333b68fab42615b295f49b128da2407611c752fafd"
+    },
+    {
+      "path": "assets/audio-s3/clean-fiber_shear-1.mp3",
+      "bytes": 4432,
+      "sha256": "7440287873a7a03e843492fc0bee025d3db5843542d930fe954aefe381af4e80"
+    },
+    {
+      "path": "assets/audio-s3/clean-fiber_shear-2.mp3",
+      "bytes": 4746,
+      "sha256": "ab27116af8695d29b5f176fe71fc1a19944cd84894509b4d56075dcd2c473fdd"
+    },
+    {
+      "path": "assets/audio-s3/clean-fine_crumb-0.mp3",
+      "bytes": 3805,
+      "sha256": "6d97a4825e12b18f9c49445fc8cf4d5a4af2562cecc414d444c46aacf5399623"
+    },
+    {
+      "path": "assets/audio-s3/clean-fine_crumb-1.mp3",
+      "bytes": 4119,
+      "sha256": "f585044deaf9f9d7b92d4608038cbaae0b1c3b767cffc570b749519f035fba66"
+    },
+    {
+      "path": "assets/audio-s3/clean-fine_crumb-2.mp3",
+      "bytes": 4119,
+      "sha256": "982692a716bdccc849133851e1398a8b8cbbd5687c9ef9a39cac95a8dc1c11e9"
+    },
+    {
+      "path": "assets/audio-s3/clean-firm_body-0.mp3",
+      "bytes": 3492,
+      "sha256": "f6fa18b2f924a2b2a55eef4b695ccf1066a88b92697e5dae391a821c0019f2c7"
+    },
+    {
+      "path": "assets/audio-s3/clean-firm_body-1.mp3",
+      "bytes": 3805,
+      "sha256": "a12b43c96dd3ccadc29e5d6e9bbc8fc930cac8bd4fa2a6f7fb31f8ad36068cbd"
+    },
+    {
+      "path": "assets/audio-s3/clean-firm_body-2.mp3",
+      "bytes": 3805,
+      "sha256": "b359be414b3ab4b19b038eb68874b2e3c2fb50dc8165bd91439e488ed5b58f67"
+    },
+    {
+      "path": "assets/audio-s3/clean-firm_fiber-0.mp3",
+      "bytes": 4746,
+      "sha256": "dc8a709612693faefe1bb2df50d02f12a81c7f695228fd8d24341d7c9ce6241b"
+    },
+    {
+      "path": "assets/audio-s3/clean-firm_fiber-1.mp3",
+      "bytes": 5059,
+      "sha256": "078a72498bb8c6b0a58d5f8ad91082951b18a120a89550e573b70bff3c9030ef"
+    },
+    {
+      "path": "assets/audio-s3/clean-firm_fiber-2.mp3",
+      "bytes": 5373,
+      "sha256": "c6783e9b2a8ddbac2e6c9f893c09c360601d5fdddc9bd6a3a30bf21ea9ae9ca1"
+    },
+    {
+      "path": "assets/audio-s3/clean-hard_snap-0.mp3",
+      "bytes": 2865,
+      "sha256": "0fee574c6c87a551bf5e22c58cba2a67b73ce2cd78090cc9079ab7ffde3f64d6"
+    },
+    {
+      "path": "assets/audio-s3/clean-hard_snap-1.mp3",
+      "bytes": 2865,
+      "sha256": "8e61663816b54f5cf5908a0a3d1399c3e034e9fea8b7ec028aed3b390a108de8"
+    },
+    {
+      "path": "assets/audio-s3/clean-hard_snap-2.mp3",
+      "bytes": 3178,
+      "sha256": "a4b5b1f2417fa29ec0314598acde85772cefad2206abaf8ae5526e8eadbd914e"
+    },
+    {
+      "path": "assets/audio-s3/clean-hollow_wall-0.mp3",
+      "bytes": 3178,
+      "sha256": "88ca782cb762f58c5fa3946f6bb2e240ba6949e0bd7abdf06777c624cf2f542f"
+    },
+    {
+      "path": "assets/audio-s3/clean-hollow_wall-1.mp3",
+      "bytes": 3178,
+      "sha256": "daa1e5250179f23749b74d4d3ebaab9f6617be6a3d499bf8a490e74d052ed156"
+    },
+    {
+      "path": "assets/audio-s3/clean-hollow_wall-2.mp3",
+      "bytes": 3492,
+      "sha256": "eb82ead3cbd29cb63daf8b86a84227db99469ba9284f34aaa8418466f15aee19"
+    },
+    {
+      "path": "assets/audio-s3/clean-juicy_pulp-0.mp3",
+      "bytes": 3805,
+      "sha256": "c7ceb5b90a279254f1fc02376a97e861c157dc03ee440de0ee66a9158f8310e2"
+    },
+    {
+      "path": "assets/audio-s3/clean-juicy_pulp-1.mp3",
+      "bytes": 4119,
+      "sha256": "4631cb08678baada7dc4de125a7185775e08d8c5e85a172fbbf51a27b73d6eec"
+    },
+    {
+      "path": "assets/audio-s3/clean-juicy_pulp-2.mp3",
+      "bytes": 4119,
+      "sha256": "33cf4aa75e30091c17e210806c5d4d829331dd78c9fea8a860f3e08fcd9568bb"
+    },
+    {
+      "path": "assets/audio-s3/clean-layer_shear-0.mp3",
+      "bytes": 4432,
+      "sha256": "cc69f81273654b665c92923e5bd783548f8a9587a4147ed594ad2a29370c9e1b"
+    },
+    {
+      "path": "assets/audio-s3/clean-layer_shear-1.mp3",
+      "bytes": 4746,
+      "sha256": "3f726ac41e332ae0581fc27fa139e203a31cd038c03d33060ac650ac6d8eb3aa"
+    },
+    {
+      "path": "assets/audio-s3/clean-layer_shear-2.mp3",
+      "bytes": 5059,
+      "sha256": "0f36c13d9b1eabed5ba70e6df0cf514db03160f422c99dc605ecf89272f00e50"
+    },
+    {
+      "path": "assets/audio-s3/clean-layered_leaf-0.mp3",
+      "bytes": 4432,
+      "sha256": "50560463f1c9b4b96c71421a1b7eae53c0dfcd6449c5fd0e9607504d47b252f5"
+    },
+    {
+      "path": "assets/audio-s3/clean-layered_leaf-1.mp3",
+      "bytes": 4432,
+      "sha256": "5f794fc57dea164a28b03cd3119ef2028bc44138d8e36bcb1be09e2b5ef2a924"
+    },
+    {
+      "path": "assets/audio-s3/clean-layered_leaf-2.mp3",
+      "bytes": 4746,
+      "sha256": "afbc79672975e4f79ce942103619080b92509d5e245f4e9a30276e030ff5622f"
+    },
+    {
+      "path": "assets/audio-s3/clean-nut_fracture-0.mp3",
+      "bytes": 2865,
+      "sha256": "a535468a4969dc20e5b80a3bed2058a1b30cddd05f38467a9696c4bcfe286e34"
+    },
+    {
+      "path": "assets/audio-s3/clean-nut_fracture-1.mp3",
+      "bytes": 3178,
+      "sha256": "130f521e39797075b63b618ca7b077899d56502c41e34dedea615b6078761cc8"
+    },
+    {
+      "path": "assets/audio-s3/clean-nut_fracture-2.mp3",
+      "bytes": 3178,
+      "sha256": "f4e44246f194014e038144104cd25dbbccb5f39ec1e9388118fe28f1e0d97bba"
+    },
+    {
+      "path": "assets/audio-s3/clean-papery_skin-0.mp3",
+      "bytes": 3492,
+      "sha256": "f83b0b9cde1a515052d9ef8bfaa2622c0ec41e27f32e7f4460bc73c3098aae8e"
+    },
+    {
+      "path": "assets/audio-s3/clean-papery_skin-1.mp3",
+      "bytes": 3492,
+      "sha256": "e8ba4556875849d78a2d3726573fa13751d45b4d0d9184ccd4afc218052ba9e8"
+    },
+    {
+      "path": "assets/audio-s3/clean-papery_skin-2.mp3",
+      "bytes": 3805,
+      "sha256": "dee303f6265a52d8e550bc5e0662cb3e84450d3da068115034dbfd99dc733609"
+    },
+    {
+      "path": "assets/audio-s3/clean-rind_cut-0.mp3",
+      "bytes": 4119,
+      "sha256": "54b05cfe113743ed30813e2177fddf7fdd58ead675730ea4b78b1e527f30ab54"
+    },
+    {
+      "path": "assets/audio-s3/clean-rind_cut-1.mp3",
+      "bytes": 4119,
+      "sha256": "64fdae660fdb326fdd449d5f65f5b7d22086e48b30fb1fbb4fede72310dc87a2"
+    },
+    {
+      "path": "assets/audio-s3/clean-rind_cut-2.mp3",
+      "bytes": 4432,
+      "sha256": "d905af6f97c144012570ff754d627cc89cc37006bda043b011e645b1092c1d29"
+    },
+    {
+      "path": "assets/audio-s3/clean-seed_grain-0.mp3",
+      "bytes": 3178,
+      "sha256": "4338987bc946dd356a5df96b12534367016abccdf8d077daa46a463205a7f8d5"
+    },
+    {
+      "path": "assets/audio-s3/clean-seed_grain-1.mp3",
+      "bytes": 3178,
+      "sha256": "efedac005bf6de76fa3f88c22a8c8066a4fe44221a7cc21ecbb1bad7c8bd70d0"
+    },
+    {
+      "path": "assets/audio-s3/clean-seed_grain-2.mp3",
+      "bytes": 3178,
+      "sha256": "ec14bee37db336214de285d48a9f8a6b33085e5f950363b612e84927a6a7e4d4"
+    },
+    {
+      "path": "assets/audio-s3/clean-soft_compress-0.mp3",
+      "bytes": 3805,
+      "sha256": "9112535858cb0595b44c2eb93c9ee95ef532a37580e53a659580ae8c694f4fa3"
+    },
+    {
+      "path": "assets/audio-s3/clean-soft_compress-1.mp3",
+      "bytes": 4119,
+      "sha256": "23d5ef6127a75c838d21401126fd2bb4ed755996c8c0b20aa4e5c76a02be9524"
+    },
+    {
+      "path": "assets/audio-s3/clean-soft_compress-2.mp3",
+      "bytes": 4119,
+      "sha256": "a6e5c8848e991eccb500407b185a2e697f123b72ec74b18b021ecc2bcaaf3ffd"
+    },
+    {
+      "path": "assets/audio-s3/clean-soft_fiber-0.mp3",
+      "bytes": 4432,
+      "sha256": "3570396f5aeff1b9381dee9b163c667d9aa5e210ed4c112237645366a0579af7"
+    },
+    {
+      "path": "assets/audio-s3/clean-soft_fiber-1.mp3",
+      "bytes": 4746,
+      "sha256": "32bd422bb3dfa150d0d265d9d29c1be33ac847839e4079842a7169941b1d0ad7"
+    },
+    {
+      "path": "assets/audio-s3/clean-soft_fiber-2.mp3",
+      "bytes": 5059,
+      "sha256": "c9859feb745e3ad8bfd426af8a5b1a3e13f929293f890d303e43c309c1df4dcb"
+    },
+    {
+      "path": "assets/audio-s3/clean-soft_wobble-0.mp3",
+      "bytes": 3492,
+      "sha256": "2b23d63339a3e829f2494e62d9bffa7fe60d7c7cd695287c5b62889ed28f7742"
+    },
+    {
+      "path": "assets/audio-s3/clean-soft_wobble-1.mp3",
+      "bytes": 3805,
+      "sha256": "aac12288e83c5d9e8c927e855f6461b32c73d54c0dd5dbb0e98e0e94eb9fe204"
+    },
+    {
+      "path": "assets/audio-s3/clean-soft_wobble-2.mp3",
+      "bytes": 3805,
+      "sha256": "2af63ba43c33fca6b7cf04f76f8f353b63fced6cfc1fc1e92d0100801ee3125d"
+    },
+    {
+      "path": "assets/audio-s3/clean-thin_skin-0.mp3",
+      "bytes": 2551,
+      "sha256": "83ebfc92920886ec9733d166b76fc84fbad66d6bbec62cb205e9341fb3f0f5cb"
+    },
+    {
+      "path": "assets/audio-s3/clean-thin_skin-1.mp3",
+      "bytes": 2551,
+      "sha256": "1a44adf5a08ea3a2e678b986515d064d61d3438093a4039cdb308609c9b571a6"
+    },
+    {
+      "path": "assets/audio-s3/clean-thin_skin-2.mp3",
+      "bytes": 2551,
+      "sha256": "25015f2329c43dd935c38561fba14deed92b06e50c6d9b23e89cbd67738bf1b1"
+    },
+    {
+      "path": "assets/audio-s3/clean-watery_crisp-0.mp3",
+      "bytes": 3492,
+      "sha256": "69aca8f0ed9e6edf820afcbd4ef2ced657d118e375656957e399d3ee8cfd7c9a"
+    },
+    {
+      "path": "assets/audio-s3/clean-watery_crisp-1.mp3",
+      "bytes": 3492,
+      "sha256": "9f666f1a897c16a2ad1400cc7e87166ba082fc90d44e86b12b1c581532ec88e4"
+    },
+    {
+      "path": "assets/audio-s3/clean-watery_crisp-2.mp3",
+      "bytes": 3805,
+      "sha256": "6974bba6d0074dc84f75c5c391162e81286af0f66aba6d5701b0f4130f40d5b5"
+    },
+    {
+      "path": "assets/audio-s3/clean-wet_gel-0.mp3",
+      "bytes": 3492,
+      "sha256": "6d607828843c6a7f65ab4e84e0c2757277770016b4a0b0b8ce598dd34f7cc1e6"
+    },
+    {
+      "path": "assets/audio-s3/clean-wet_gel-1.mp3",
+      "bytes": 3805,
+      "sha256": "538e6f0ca523aa9ef037114fe2685fc518d31c1c2b23f5d74cb5a4f81e426b3f"
+    },
+    {
+      "path": "assets/audio-s3/clean-wet_gel-2.mp3",
+      "bytes": 3805,
+      "sha256": "640471b114290729366c52ad28afd404c2cc9bb591430a53b64613ed060fa3ad"
+    },
+    {
+      "path": "assets/audio-s3/fat_glide-0.mp3",
+      "bytes": 3492,
+      "sha256": "4dc68fea1aa98b1df261f48e7f98fc7678669bb8d0b9e24d05563ee0d6cf94f3"
+    },
+    {
+      "path": "assets/audio-s3/fat_glide-1.mp3",
+      "bytes": 3492,
+      "sha256": "02be0055e4caad041d6b0b13458265b3c75cc7830381b0e53bb4304d7a6f5419"
+    },
+    {
+      "path": "assets/audio-s3/fat_glide-2.mp3",
+      "bytes": 3492,
+      "sha256": "b1207bbfeb61e606b836da2242e563889f6b7d50d9b2e6283f04f73dbb20e382"
+    },
+    {
+      "path": "assets/audio-s3/real_bread_rub-0.mp3",
+      "bytes": 5373,
+      "sha256": "d3c3f0b508d69b36c10f0b25bd609b337c2cb952b67964ef69115a4a6684d93e"
+    },
+    {
+      "path": "assets/audio-s3/real_bread_rub-1.mp3",
+      "bytes": 5059,
+      "sha256": "754f8560598542928c151a7cf3e6bde6ace1c54c98b2a2eb629f122c90b6e080"
+    },
+    {
+      "path": "assets/audio-s3/real_bread_rub-2.mp3",
+      "bytes": 5059,
+      "sha256": "7b89a025600e53045b57abfd834f15dcb425c8c189aef2e0321cfbf727213b5f"
+    },
+    {
+      "path": "assets/audio-s3/real_curd_slice-0.mp3",
+      "bytes": 4432,
+      "sha256": "b2f21be339313da5a34a857f44fb7ba786b9e80f39f62e6b774d0435359e0b99"
+    },
+    {
+      "path": "assets/audio-s3/real_curd_slice-1.mp3",
+      "bytes": 4432,
+      "sha256": "e36a629c8df655273af3b16eec734fb93d9ba6087822f82f81a16a0eda76f6c8"
+    },
+    {
+      "path": "assets/audio-s3/real_curd_slice-2.mp3",
+      "bytes": 4432,
+      "sha256": "a619cfebe62603c79e161ea42ad257f1ea17caeed7bd5190f4dcf242abe5cc14"
+    },
+    {
+      "path": "assets/audio-s3/real_leaf_shear-0.mp3",
+      "bytes": 4746,
+      "sha256": "dc5cd64f21e458b4af2e42ab5a17596fb506e6053c97896d792e956623b95c7b"
+    },
+    {
+      "path": "assets/audio-s3/real_leaf_shear-1.mp3",
+      "bytes": 4432,
+      "sha256": "6b3d10bc0b0650c5b8af951a610f117ed91ea1e60e7e3c1d4899f876e98ed88a"
+    },
+    {
+      "path": "assets/audio-s3/real_leaf_shear-2.mp3",
+      "bytes": 4432,
+      "sha256": "f68bac56fd4b3e8d85eb4fc9ac51050418df1b3bf388d09f1713edd5f73db62a"
+    },
+    {
+      "path": "assets/audio-s3/real_muscle_shear-0.mp3",
+      "bytes": 4746,
+      "sha256": "675f865fc93a1dedaa9c595f3f178ec643fc5f9272ee360d15ebad3480e4c066"
+    },
+    {
+      "path": "assets/audio-s3/real_muscle_shear-1.mp3",
+      "bytes": 4432,
+      "sha256": "8a0ef0c29196ac569d5e05b5d869febcfc706baad185b78c00321e52633cdfa0"
+    },
+    {
+      "path": "assets/audio-s3/real_muscle_shear-2.mp3",
+      "bytes": 4432,
+      "sha256": "a26bec7bac4fa04241fe129c738ce45b229a9a6e254792db6609f9597d2937ad"
+    },
+    {
+      "path": "assets/audio-s3/root_fiber-0.mp3",
+      "bytes": 3492,
+      "sha256": "6303a795b9164749289c73ada778d146419836697a241b86ffb65b2315434160"
+    },
+    {
+      "path": "assets/audio-s3/root_fiber-1.mp3",
+      "bytes": 3492,
+      "sha256": "750031e011f17a4b5e9a06761fab00e00b053aec83bb682c9d6f3133dc5adc5f"
+    },
+    {
+      "path": "assets/audio-s3/root_fiber-2.mp3",
+      "bytes": 3492,
+      "sha256": "3cef0ad669c67e7eb7c6e39c3b949d9d8ef5189e4fe6c496ba5c693ba7ad00c9"
+    },
+    {
+      "path": "assets/audio-s3/stem_snip-0.mp3",
+      "bytes": 2865,
+      "sha256": "a6579e5b7a493c900bfd47e553539ac9d3c1e1fc15c475eae6f5c55669671ab3"
+    },
+    {
+      "path": "assets/audio-s3/stem_snip-1.mp3",
+      "bytes": 2865,
+      "sha256": "e6415b74de21632d9e1337ee7ac3a2f38c14a8ef572bf2121485089482dea3e9"
+    },
+    {
+      "path": "assets/audio-s3/stem_snip-2.mp3",
+      "bytes": 3178,
+      "sha256": "e6cb7d470cbf9fc70cf0f8d9278af1d0625c631258d190a9aba955d5e8ec589c"
+    },
+    {
+      "path": "assets/audio-s3/thin_shell-0.mp3",
+      "bytes": 3178,
+      "sha256": "1b222862c8d63bd4b2d1d8153fe9654f1194a770a11e764e34b77befd7df7f09"
+    },
+    {
+      "path": "assets/audio-s3/thin_shell-1.mp3",
+      "bytes": 3178,
+      "sha256": "f8d7c7260370bf81dfafc86142b6c06160927012aa4fb14c4960d4fa1aad6068"
+    },
+    {
+      "path": "assets/audio-s3/thin_shell-2.mp3",
+      "bytes": 3178,
+      "sha256": "962a018ae7b83f4e254268b251852a20b77745092a0127e0ebf6505cb92d9a0f"
+    },
+    {
+      "path": "assets/audio/bgm.mp3",
+      "bytes": 591873,
+      "sha256": "47664ce777e3ae74743b2a98c4639894ac7f0b987463af127759788c266262f2"
+    },
+    {
+      "path": "assets/catalog.json",
+      "bytes": 1660506,
+      "sha256": "6d867b552cfd36149897abe65aa54c958ded9bb1f70b29906da96d5ca6205aff"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_blue_gingham-thumb.webp",
+      "bytes": 2566,
+      "sha256": "9bae1fa35448998bef5adc5601bec045b4f756d9d17bc095dca1048eaf0b6789"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_blue_green_stripe-thumb.webp",
+      "bytes": 3758,
+      "sha256": "02429cf0f5d7bd9683e120673223040f6b1ff3665c3d16f626efbe7bd5becb63"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_blue_green_stripe.webp",
+      "bytes": 71368,
+      "sha256": "898c781ce293f3a3c13b92f0f54475ab1d19c38f969e445a86225d6febc50db4"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_blue_orange_stripe-thumb.webp",
+      "bytes": 4140,
+      "sha256": "9a04f42ef4ba7d9a172604491a5162bea83b607696daf58aedd99b1e6fa89d32"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_blue_orange_stripe.webp",
+      "bytes": 79508,
+      "sha256": "b4bc3e2ea16dd1e9b8691590b36cde04d476f856e3900c915b162b3515e1907c"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_green_blue_dots-thumb.webp",
+      "bytes": 6070,
+      "sha256": "fb97322e1ccd638bc8f65939ee9fa8751d12b1c1bc574e09f6494b5217345ef2"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_green_blue_dots.webp",
+      "bytes": 55952,
+      "sha256": "8f4743edc3a941ce53d4c545f2173f2632838e155bd118561703ee2e4d20ebb4"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_green_gingham-thumb.webp",
+      "bytes": 4428,
+      "sha256": "45c73deba87e079072719f80d2ca4b23c01ff3dc774e3f2818c1c7497825efc8"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_green_gingham.webp",
+      "bytes": 63982,
+      "sha256": "3479c88983ac7edb25b24a93cb74801adea02ea6e3d29c19f976a61e93503390"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_lilac_gingham-thumb.webp",
+      "bytes": 4130,
+      "sha256": "3073ebacabfcef843430900ef2cffcdc47373aef99c31356c28225b8a1757fe1"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_lime_dots-thumb.webp",
+      "bytes": 3480,
+      "sha256": "9ddbe616b4be03ba4370bf7330c52e1abcb41f78c831d891539fa02527b1bbf9"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_lime_dots.webp",
+      "bytes": 35430,
+      "sha256": "0c00e25068298a217fe9a3cc11a60ef70c58eb52ea2f32b4670fc2482a818658"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_pink_dots-thumb.webp",
+      "bytes": 6092,
+      "sha256": "dc7ee99af8ec01c47804d295e4d1f07072e0d8618eed5f922668807fa2a935db"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_pink_dots.webp",
+      "bytes": 166456,
+      "sha256": "762b55a3a00834eac421dbabb96ebdda420879cf1cd48bef44a77f7af9425d48"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_rainbow_stripe-thumb.webp",
+      "bytes": 3014,
+      "sha256": "eeb50264d513eee434d8c605f89188cd4f62896a978862e7d19d4c13e9e004a7"
+    },
+    {
+      "path": "assets/cloths-s4/cloth_rainbow_stripe.webp",
+      "bytes": 47526,
+      "sha256": "73e60cfdbbfbc4f0375c28670fb430e0c71c86893dfa97e93afa3f41bbd9d92e"
+    },
+    {
+      "path": "assets/copy-s4.json",
+      "bytes": 8534,
+      "sha256": "465e6e763b2753f87f2b68d216c569358ffeb469e58718cea2c3b8cb6bcca761"
+    },
+    {
+      "path": "assets/fonts/liansheng-s3.woff",
+      "bytes": 630248,
+      "sha256": "5f48684cd45cc3de4b221b49b85116df1b61ae8a496fdbfce536c316190bca16"
+    },
+    {
+      "path": "assets/fonts/spirinotes.otf",
+      "bytes": 35436,
+      "sha256": "38ab9fb06ead94122215c10958fabc3a896c1b056167d9321a2943cd15183b45"
+    },
+    {
+      "path": "assets/food-rules-s5.json",
+      "bytes": 73599,
+      "sha256": "7779ca5bd19a8f8f1122a0d0f214f86402e06b46043b6bf45439a27dc395bc2e"
+    },
+    {
+      "path": "assets/foods-s3/beef_ball_cutface.webp",
+      "bytes": 36804,
+      "sha256": "7ff0ccffa64cfb41ee0e9e39944fa80ed70c45148b03d164bb9ccd4c29c52240"
+    },
+    {
+      "path": "assets/foods-s3/beef_ball_whole.webp",
+      "bytes": 37384,
+      "sha256": "bd3809236c5686e321a1fe9325bc36554235224a2dd8e7f03aab386b1bb0bf89"
+    },
+    {
+      "path": "assets/foods-s3/beef_shank_cutface.webp",
+      "bytes": 47996,
+      "sha256": "3d5698313c7232cfd7b3e62d3f3da3f945af5445403ce774424b1239fa0b7cc7"
+    },
+    {
+      "path": "assets/foods-s3/beef_shank_whole.webp",
+      "bytes": 63888,
+      "sha256": "27ec3121b5359aa342ada3529ca3dfde9c618ab1e04f6a15ff41ad57bcf63373"
+    },
+    {
+      "path": "assets/foods-s3/blue_cheese_cutface.webp",
+      "bytes": 27504,
+      "sha256": "6750321fb71fdd0855add84498bc09835b81f85094d9a6967115c157a4916e63"
+    },
+    {
+      "path": "assets/foods-s3/blue_cheese_gameface.webp",
+      "bytes": 51070,
+      "sha256": "34aba32e4f31757835f10e10c1a898d2c16cde861caabeb3c9287264ecbe066b"
+    },
+    {
+      "path": "assets/foods-s3/blue_cheese_whole.webp",
+      "bytes": 39784,
+      "sha256": "2c27a015959457ee795e52ba1ab2bb10f687e2197e129012beca529af9046a14"
+    },
+    {
+      "path": "assets/foods-s3/butter_cutface.webp",
+      "bytes": 14560,
+      "sha256": "2834a402501a483cd834ccab1cf70de80b0eecbc396c72e6a1ef014b7cd9611a"
+    },
+    {
+      "path": "assets/foods-s3/butter_whole.webp",
+      "bytes": 22338,
+      "sha256": "db87b7f71532cc9123d0059f672720024e49e6283fc3de7f2fb2df28d0172a0c"
+    },
+    {
+      "path": "assets/foods-s3/camembert_cutface.webp",
+      "bytes": 15220,
+      "sha256": "c9251e05e4b1babc96bc16fb16ceddeb38d6db724c836852fba4861c896b9086"
+    },
+    {
+      "path": "assets/foods-s3/camembert_whole.webp",
+      "bytes": 26384,
+      "sha256": "bdb0114370fa5cd40d25e3df3d9608b02d8d7cefaafd0141c1c69e1c252047e1"
+    },
+    {
+      "path": "assets/foods-s3/chicken_breast_cutface.webp",
+      "bytes": 23346,
+      "sha256": "4526cf8a3d91b4d8a82f96d6c84bd4fedae52cc1e4227bdcc387d3f9345f0bd4"
+    },
+    {
+      "path": "assets/foods-s3/chicken_breast_whole.webp",
+      "bytes": 49674,
+      "sha256": "febb1af201e7edf0d72afd77db09db89f9645d31da240f4622861e1dbc2d710a"
+    },
+    {
+      "path": "assets/foods-s3/croissant_cutface.webp",
+      "bytes": 35554,
+      "sha256": "60323b32d3ffdb1fa9e321e78fbddc48b0cb2bef827eb80267bde2baefa4a1db"
+    },
+    {
+      "path": "assets/foods-s3/croissant_end0.webp",
+      "bytes": 56424,
+      "sha256": "c7c5c00af4aeb8128b312f26b65237e6bd4d658ecde70185e600d571dcace28f"
+    },
+    {
+      "path": "assets/foods-s3/croissant_end1.webp",
+      "bytes": 54996,
+      "sha256": "581f9140a28650ab985371f2299900e6e42108e26e9afdf17aa84adb468e1b15"
+    },
+    {
+      "path": "assets/foods-s3/croissant_whole.webp",
+      "bytes": 64930,
+      "sha256": "8d3e57e357839dde2ded12afeb3a18a00423c01a54065315d8a0a4c6a360f4c9"
+    },
+    {
+      "path": "assets/foods-s3/fish_ball_cutface.webp",
+      "bytes": 28266,
+      "sha256": "f9ff1c1fed018c8ef3f572747f108ba0984f2c8f5d6ddd6aa8206f2e8980d3e1"
+    },
+    {
+      "path": "assets/foods-s3/fish_ball_whole.webp",
+      "bytes": 33896,
+      "sha256": "6865736991fda47356c207da2e4eb6200501b8d47a5682899dd341e084e247ff"
+    },
+    {
+      "path": "assets/foods-s3/luncheon_meat_cutface.webp",
+      "bytes": 25714,
+      "sha256": "a6c9207321da6c7133c8928da13a5e07ecc1cceb547b0b48cc74098e5b766e09"
+    },
+    {
+      "path": "assets/foods-s3/luncheon_meat_whole.webp",
+      "bytes": 42400,
+      "sha256": "403d877bf4508c9de35b4d9d0acae628722d07c85364effeb2f84bfd17b9092e"
+    },
+    {
+      "path": "assets/foods-s3/macaron_cutface.webp",
+      "bytes": 36990,
+      "sha256": "f9c028b97ddc4a9ccca444f7937a1a04c1392b8490215c030784106e75728474"
+    },
+    {
+      "path": "assets/foods-s3/macaron_end0.webp",
+      "bytes": 55088,
+      "sha256": "e0894ed2ccce04a368cb333a4c0946141bc16c6fb3d1985d2e61b189f33f6611"
+    },
+    {
+      "path": "assets/foods-s3/macaron_end1.webp",
+      "bytes": 54058,
+      "sha256": "14b76550daa322086b8aeb402e0fe2b089aeaed7abfb701a121ccab757ee5d55"
+    },
+    {
+      "path": "assets/foods-s3/macaron_whole.webp",
+      "bytes": 60380,
+      "sha256": "6c5de83dc7f4d7e27542f0597ff03d54b3c5fdfd10f3112807b60f85bc315869"
+    },
+    {
+      "path": "assets/foods-s3/mackerel_cutface.webp",
+      "bytes": 18234,
+      "sha256": "3f06b045e84dc3d2fd70b41e59d12459abb8e5931bab247a32a22d32aea806eb"
+    },
+    {
+      "path": "assets/foods-s3/mackerel_whole.webp",
+      "bytes": 55306,
+      "sha256": "56c9a35d2923b9b17764726db633186d28afe89004b955e04ba9c3bde1e524fe"
+    },
+    {
+      "path": "assets/foods-s3/milk_pudding_cutface.webp",
+      "bytes": 13504,
+      "sha256": "731a6e91c5eeb23fae16b2f24611d34e4ac9c44dfb87298cd5de8e91fcfad049"
+    },
+    {
+      "path": "assets/foods-s3/milk_pudding_whole.webp",
+      "bytes": 12284,
+      "sha256": "53a6ec4362a7ab0cba2286f7945637118f1bc96ce8b802a48e32432036a0bf52"
+    },
+    {
+      "path": "assets/foods-s3/mozzarella_ball_cutface.webp",
+      "bytes": 24946,
+      "sha256": "494441ff8dd03b248d03cb30f6d966a1706ac8201a9b89ec3eee695457a4b542"
+    },
+    {
+      "path": "assets/foods-s3/mozzarella_ball_whole.webp",
+      "bytes": 23772,
+      "sha256": "bdbbf0a63fc04669c2ada6adb3233d91a1b6144e1915256665631ec61b0d99d7"
+    },
+    {
+      "path": "assets/foods-s3/pork_belly_cutface.webp",
+      "bytes": 27622,
+      "sha256": "aefd282f65beadb904dc6779aff0301905b50f55d5bff4712be11219746f48c8"
+    },
+    {
+      "path": "assets/foods-s3/pork_belly_whole.webp",
+      "bytes": 48066,
+      "sha256": "d48c410e62626c557e462d6ff90ceac79544f6b6c0b76b899b2ace26cb3dd2e7"
+    },
+    {
+      "path": "assets/foods-s3/shrimp_cutface.webp",
+      "bytes": 70076,
+      "sha256": "f7f2b34b1cf8ed866cded1f72fadcfa069f210f60f00776ad7d961ef656e524f"
+    },
+    {
+      "path": "assets/foods-s3/shrimp_whole.webp",
+      "bytes": 79124,
+      "sha256": "0588a3fed2cb414e2b2cc83b5475ae4fcc896ff80485f6440246d6355d4145d6"
+    },
+    {
+      "path": "assets/foods-s3/spiced_tofu_dry_cutface.webp",
+      "bytes": 19394,
+      "sha256": "d9c09c1071c4f40e8ea2671616a73dc5dc83025ffa58b5256ca152214d5a13b2"
+    },
+    {
+      "path": "assets/foods-s3/spiced_tofu_dry_whole.webp",
+      "bytes": 36542,
+      "sha256": "7194076640562dc8047b2d45c58ecf6cba5db17aa868f328bfbfffd61c9d1ee3"
+    },
+    {
+      "path": "assets/foods-s3/tofu_puff_cutface.webp",
+      "bytes": 43580,
+      "sha256": "96043ea9d73628b56dfcf36460cd8182ea3a7c75e22de881d220e64d6f09bfbf"
+    },
+    {
+      "path": "assets/foods-s3/tofu_puff_whole.webp",
+      "bytes": 42666,
+      "sha256": "de7efed8770184952fda67968d1705f67a46ad40d3a6e9488af10fa9a2ff9ce7"
+    },
+    {
+      "path": "assets/foods-s4/melon_cutface.webp",
+      "bytes": 82726,
+      "sha256": "2ef70763384e421f9015ee4badb43f5aeef5fddceab567312ec9665b5f4cfe65"
+    },
+    {
+      "path": "assets/foods-s4/melon_end0.webp",
+      "bytes": 50578,
+      "sha256": "08f6a1660be4ba450174c8d92694a1b75279082a2dcaf1fa6aea6d44e7ebbc32"
+    },
+    {
+      "path": "assets/foods-s4/melon_end1.webp",
+      "bytes": 48828,
+      "sha256": "c87cc4f3cb4e78520f32229fee094d33260f6e4ee3b4118ed59d41723229bfa3"
+    },
+    {
+      "path": "assets/foods-s4/melon_whole.webp",
+      "bytes": 126242,
+      "sha256": "6f4f8fcd9b784a5425441570d652d33c7bbbee2c3424cb9d733216d2598b4994"
+    },
+    {
+      "path": "assets/foods-s5/bamboo_shoot_transverse.webp",
+      "bytes": 50130,
+      "sha256": "4e92db4813fa75157f951c253246499c1d6cd3decd93eceed3cf5bc9a8d4ab4a"
+    },
+    {
+      "path": "assets/foods-s5/shiitake_cap_only_section.webp",
+      "bytes": 85582,
+      "sha256": "b397b7398d7e0428dd2285656b0c97ad8095263dfcd23111d3fbc2c3d5f79eba"
+    },
+    {
+      "path": "assets/foods-s5/shiitake_cap_only_whole.webp",
+      "bytes": 199588,
+      "sha256": "75a376f1768d86fd3e1daaa06951a5eb0ea86d27b190fce17bf70bf1719b4baa"
+    },
+    {
+      "path": "assets/foods/beetroot_whole.webp",
+      "bytes": 262438,
+      "sha256": "00c5841a1626d67f978790e46b7c9854dadf16078a622d6af2ffeeb626bcde6a"
+    },
+    {
+      "path": "assets/foods/boiled_egg_cutface.webp",
+      "bytes": 135114,
+      "sha256": "cbe8485ef0a9754acad03747e83ccbf310d8ddbaa79e6ba08e242f1752d2c02e"
+    },
+    {
+      "path": "assets/foods/cabbage_cutface.webp",
+      "bytes": 154120,
+      "sha256": "6083f89f0cffe632238dbab901355544bb7db12df82f3ae9ae9f7f68d99ac71a"
+    },
+    {
+      "path": "assets/foods/celery_whole.webp",
+      "bytes": 128818,
+      "sha256": "377ec059ce1d93fb241be0d36fe9843deb6c6ae9b83ae9ac630c9a7b81a8b130"
+    },
+    {
+      "path": "assets/foods/corn_cutface.webp",
+      "bytes": 159222,
+      "sha256": "f48b5fcb6f10eac7059168b6f06ed2aa72a94bc4bfaf44c4870716135548d6f0"
+    },
+    {
+      "path": "assets/foods/cucumber_cutface.webp",
+      "bytes": 160442,
+      "sha256": "a3279221d6ead2f6abeb8867c171f61c95299e289a003018a0e6ad37845701cf"
+    },
+    {
+      "path": "assets/foods/fig_cutface.webp",
+      "bytes": 142674,
+      "sha256": "4adbf41cd2bd44c09ed560c02ff6cefff4ed3116ca23c75287eb307cacc3bfbe"
+    },
+    {
+      "path": "assets/foods/ginger_cutface.webp",
+      "bytes": 127664,
+      "sha256": "645725de2280dea743bdfe619660bfbcfc4694a905f6fa024cc922a8d1fc4305"
+    },
+    {
+      "path": "assets/foods/latiao_whole.webp",
+      "bytes": 157056,
+      "sha256": "cb39cc8e69321ac76c6aab4855b397d346c62751c043e11b6c1fab909cbec479"
+    },
+    {
+      "path": "assets/foods/lemon_cutface.webp",
+      "bytes": 177526,
+      "sha256": "c5edfe25c70e90209dcf51778b8abd20db19a3794eba1b198fff8d9aa79734db"
+    },
+    {
+      "path": "assets/foods/lemon_whole.webp",
+      "bytes": 316934,
+      "sha256": "6c7cd5c3ee3797250efb857334cf9c3c68bc01d284c1b7897b345926e52dbf81"
+    },
+    {
+      "path": "assets/foods/mille_crepe_cutface.webp",
+      "bytes": 62870,
+      "sha256": "c4429d44474c51b76f6218f65471109f4c6ca2456f4812e7c2b2cf5267b81be7"
+    },
+    {
+      "path": "assets/foods/mille_crepe_gameface.webp",
+      "bytes": 144000,
+      "sha256": "10bcfd61ddb51e61fc7320f268402a803a291788055ac7fbbc96fa4e3889463d"
+    },
+    {
+      "path": "assets/foods/mille_crepe_whole.webp",
+      "bytes": 264174,
+      "sha256": "b85bd25e6a613bbd749bf3fcc933245dd7b42e3984da524fac0696f7e230099f"
+    },
+    {
+      "path": "assets/foods/okra_cutface.webp",
+      "bytes": 123564,
+      "sha256": "4d0c0c0216d584df4a005fa45f7fa1658d257629a1735237d675b33d44391afc"
+    },
+    {
+      "path": "assets/foods/orange_cutface.webp",
+      "bytes": 181392,
+      "sha256": "d26b0a698b8b57d9dc12483aea067d6f8ec53e3c6a5cf0568b719428d6d6de1e"
+    },
+    {
+      "path": "assets/foods/pineapple_cutface.webp",
+      "bytes": 163264,
+      "sha256": "710e70cc8cce1f968cc0a3e4017904a7541f500fe1fa2c9d01054d4d39d98eb1"
+    },
+    {
+      "path": "assets/foods/pomegranate_cutface.webp",
+      "bytes": 207902,
+      "sha256": "86cb8027e029346e8db8a6010850ce4f15cb2ab7babe9ccae8e58f2c1324a399"
+    },
+    {
+      "path": "assets/foods/pumpkin_cutface.webp",
+      "bytes": 175718,
+      "sha256": "6a744c3ff47273feacceffab84a61ffa91403750195983d3c8be4b85e0b14972"
+    },
+    {
+      "path": "assets/foods/pumpkin_gameface.webp",
+      "bytes": 185028,
+      "sha256": "16a5fbfcd91227e023a7ca2d6549483ca99123646ae71fa5d1a0b3ca85841edc"
+    },
+    {
+      "path": "assets/foods/red_chili_cutface.webp",
+      "bytes": 180914,
+      "sha256": "1247722a0674be3f53709e9bf04ada9863f60f4e00cb3d885b2be2b828dc9ad1"
+    },
+    {
+      "path": "assets/foods/salmon_cutface.webp",
+      "bytes": 91846,
+      "sha256": "b09f2cb37a2edcecdfc49d14b26f7554560cdf9bfe0f50fe42b405ead7e7bd1d"
+    },
+    {
+      "path": "assets/foods/salmon_whole.webp",
+      "bytes": 289530,
+      "sha256": "18fcadd3769478b5d257cfef62972cc6898554f8a34cecfe0641fd5fe8b60f52"
+    },
+    {
+      "path": "assets/foods/starfruit_cutface.webp",
+      "bytes": 104090,
+      "sha256": "5de64340583cb9a9b93c35cab1343a4fb4090d386073af9f9d286d5c7d654ba1"
+    },
+    {
+      "path": "assets/foods/strawberry_cutface.webp",
+      "bytes": 157482,
+      "sha256": "d8a63b1301ec56e0ae960d41a64cdafc7b6137a33b997bcef70141eef5c8cd40"
+    },
+    {
+      "path": "assets/foods/strawberry_flesh.webp",
+      "bytes": 176802,
+      "sha256": "b99c69771afb57289c843f2acc3b754fdc6969c31be544489ba127f5d7ae4182"
+    },
+    {
+      "path": "assets/foods/strawberry_whole.webp",
+      "bytes": 223486,
+      "sha256": "b0d38485b23ddc3d423d5291038da96dc05c3a61ac67fb8e02c2f8c5813a0481"
+    },
+    {
+      "path": "assets/foods/swiss_roll_cutface.webp",
+      "bytes": 154792,
+      "sha256": "554070ba4f342eb471412397ea7b786fe395d09fd8ae65991ed39f791999bcc4"
+    },
+    {
+      "path": "assets/foods/tomato_cutface.webp",
+      "bytes": 174698,
+      "sha256": "f3216e2ef0f04e219fbb6825e78779adead2b6611a4e673ad73691c1a298f822"
+    },
+    {
+      "path": "assets/foods/tomato_gameface.webp",
+      "bytes": 178018,
+      "sha256": "735dc5b636728c4283f8f998a23ff3db8500cbf34d06bc0ef30d38de1727a01a"
+    },
+    {
+      "path": "assets/foods/tomato_whole.webp",
+      "bytes": 182992,
+      "sha256": "18390cbdabd5528b13549f1777ab12a0a54fecd9a7e0fa35eb0fcb2cbc5941d6"
+    },
+    {
+      "path": "assets/foods/yellow_pepper_cutface.webp",
+      "bytes": 168294,
+      "sha256": "0045ff1bca88842511a04c3e7482f6082c808d5481ca948c1bb6e78d4af2f498"
+    },
+    {
+      "path": "assets/image-s3-map.json",
+      "bytes": 9807,
+      "sha256": "4004d1bd5311da742724b4ecf6e619486af077149ce82ab88562c091e9e62955"
+    },
+    {
+      "path": "assets/kitchen-v4.json",
+      "bytes": 12572,
+      "sha256": "14c23516b721dd578dc4c1a7302db6ec658b2d177ee7531f051d6214e1bd00b5"
+    },
+    {
+      "path": "assets/kitchen/cloth_blue_gingham.webp",
+      "bytes": 236002,
+      "sha256": "9213c61590d7be04b38cbcfc0868fe6be77c0363df3d78ba14fd2d706edb9431"
+    },
+    {
+      "path": "assets/kitchen/cloth_lilac_gingham.webp",
+      "bytes": 177164,
+      "sha256": "fdd863ae1aad22d62906975a68918e141d0ee5aaab6a1676aa428d6d1a1e0091"
+    },
+    {
+      "path": "assets/kitchen/start-bubble.png",
+      "bytes": 58170,
+      "sha256": "04c1c7c429a0ea5738df72b1fcdc41ae8735269f05069153c98350a580c1b0a6"
+    },
+    {
+      "path": "assets/optimized-s3/foods/apple_cutface.webp",
+      "bytes": 42878,
+      "sha256": "0007735e27b889a76da7b37f1c7b31fec853e2fb6a4fff4716210fb7aa50917f"
+    },
+    {
+      "path": "assets/optimized-s3/foods/apple_flesh.webp",
+      "bytes": 37364,
+      "sha256": "86fbf7f4b4e4f53678c57fd1585e465b87d3ff8f4dbc40c9318d92214f076d12"
+    },
+    {
+      "path": "assets/optimized-s3/foods/apple_gameface.webp",
+      "bytes": 42386,
+      "sha256": "046359c44fdead6c121851d9bdd90e0a11591612773a601fb860737af8a18948"
+    },
+    {
+      "path": "assets/optimized-s3/foods/apple_whole.webp",
+      "bytes": 58364,
+      "sha256": "24744e08367555f7d0270c5a7cd89c61e84cc68e430e7d02fe2509352a2b51f5"
+    },
+    {
+      "path": "assets/optimized-s3/foods/avocado_cutface.webp",
+      "bytes": 34718,
+      "sha256": "9c8e1b36672716f9a1b4af2e733ae0b93bf5503bbf500285ccf06715f855a50b"
+    },
+    {
+      "path": "assets/optimized-s3/foods/avocado_flesh.webp",
+      "bytes": 33032,
+      "sha256": "4aa4812f0cd3283ea69162601a1988891c2ec2055aed3981473cba1009d0e347"
+    },
+    {
+      "path": "assets/optimized-s3/foods/avocado_whole.webp",
+      "bytes": 78328,
+      "sha256": "d27f69e22356994615369024e7eb0e44f48efa29074a24278ce2f09e21dc3a02"
+    },
+    {
+      "path": "assets/optimized-s3/foods/bamboo_shoot_cutface.webp",
+      "bytes": 19430,
+      "sha256": "350eb0c0ee02a75bd29b6fb54d373352725d4a79b189598ea1969b5c403471c1"
+    },
+    {
+      "path": "assets/optimized-s3/foods/bamboo_shoot_whole.webp",
+      "bytes": 59524,
+      "sha256": "7c65d0018758330bf9fdbd06f282d042593b10a8f25de8a11932671e37135a6c"
+    },
+    {
+      "path": "assets/optimized-s3/foods/beetroot_cutface.webp",
+      "bytes": 51050,
+      "sha256": "01be79655c2341114115a5a1d2dec576b2e8bb694ce31b28a61a8ec8d9739434"
+    },
+    {
+      "path": "assets/optimized-s3/foods/boiled_egg_flesh.webp",
+      "bytes": 26072,
+      "sha256": "17322ee199f454c6a64d3808c7a032392b0fb25d508122b5e2b9ea6c84edcd71"
+    },
+    {
+      "path": "assets/optimized-s3/foods/boiled_egg_whole.webp",
+      "bytes": 32634,
+      "sha256": "779feb49ca48187994795362484ced91f286a1c9cd78ef1b48c52a23b41d1188"
+    },
+    {
+      "path": "assets/optimized-s3/foods/cabbage_whole.webp",
+      "bytes": 59874,
+      "sha256": "717c1fbee7ec1e6c46fb6d49856eaa98d136874d450eeacb8ebcb27ecd437742"
+    },
+    {
+      "path": "assets/optimized-s3/foods/carrot_cutface.webp",
+      "bytes": 50816,
+      "sha256": "5ac0cd202094c8a5744f68bc3538367aa13942c91ca6104bbf91f1a833628665"
+    },
+    {
+      "path": "assets/optimized-s3/foods/carrot_whole.webp",
+      "bytes": 66708,
+      "sha256": "08a2c5a5e4fef4d1293a5cc931381d3d1d0ba4a7092f7317e224ae12a84f0fd7"
+    },
+    {
+      "path": "assets/optimized-s3/foods/celery_cutface.webp",
+      "bytes": 17976,
+      "sha256": "bbb1d55727fe2089d0fce738484fd218a58d2ea8e8d80cc01c3a3911d75d9f7e"
+    },
+    {
+      "path": "assets/optimized-s3/foods/century_egg_cutface.webp",
+      "bytes": 37316,
+      "sha256": "855e135ce58b3fc3ba20e575140d0f7b0f716f6d64288f7692c7e9eb96e3e931"
+    },
+    {
+      "path": "assets/optimized-s3/foods/century_egg_flesh.webp",
+      "bytes": 36216,
+      "sha256": "67ed44cdc11c216ff68fbd32180bcb716712c7d66d3e902fb5e52e80100b2eea"
+    },
+    {
+      "path": "assets/optimized-s3/foods/century_egg_whole.webp",
+      "bytes": 59228,
+      "sha256": "4d40c6e69781a34b36047323b977046628d42ddd0bdf99d8b7c48415e6934889"
+    },
+    {
+      "path": "assets/optimized-s3/foods/cheese_cutface.webp",
+      "bytes": 15856,
+      "sha256": "b8d01e708ab0be38162c14c109568592d6b0c216539fe3271220ce25725584f8"
+    },
+    {
+      "path": "assets/optimized-s3/foods/cheese_whole.webp",
+      "bytes": 46482,
+      "sha256": "38e3daab42f1a010611bfce32502b4a15ef0409fa668f88b18fa9870e81b35c1"
+    },
+    {
+      "path": "assets/optimized-s3/foods/corn_whole.webp",
+      "bytes": 61860,
+      "sha256": "864d1489a78fe18cf0e8f01187f3623ae4a90e32052d07914832556fb0f2baa7"
+    },
+    {
+      "path": "assets/optimized-s3/foods/cucumber_flesh.webp",
+      "bytes": 42838,
+      "sha256": "1030a35bc101a8a4b38c618bcad3c80df042f4c5876ce9b3b0758a7165b30d82"
+    },
+    {
+      "path": "assets/optimized-s3/foods/cucumber_whole.webp",
+      "bytes": 70272,
+      "sha256": "11581b0ed3101a98cd67687ad6ee2928a01cd77393ef3fe15bc4c1beff56a0fc"
+    },
+    {
+      "path": "assets/optimized-s3/foods/dragonfruit_cutface.webp",
+      "bytes": 46240,
+      "sha256": "a080c0b6ba7e0a37339424c92e63c678de3368f1742883837245129ef2009314"
+    },
+    {
+      "path": "assets/optimized-s3/foods/dragonfruit_whole.webp",
+      "bytes": 84732,
+      "sha256": "dd17737b3793c08538b465561a36f5d3379ddde1b36e0bee63942acdba8da59c"
+    },
+    {
+      "path": "assets/optimized-s3/foods/eggplant_cutface.webp",
+      "bytes": 33172,
+      "sha256": "4c13351593800b0256ba093eb618026f5a86df749e0574b772b998db92402a8c"
+    },
+    {
+      "path": "assets/optimized-s3/foods/eggplant_whole.webp",
+      "bytes": 72622,
+      "sha256": "8e5ecfb48ab8bce5c03b4aa4d54547151c2e8acdba4b48a88f42950bcf3048d6"
+    },
+    {
+      "path": "assets/optimized-s3/foods/fig_flesh.webp",
+      "bytes": 48322,
+      "sha256": "de12de19f88c6446b97027d551296a7869beb90789e2914295ed4d8773791e85"
+    },
+    {
+      "path": "assets/optimized-s3/foods/fig_whole.webp",
+      "bytes": 42862,
+      "sha256": "1ff1352a86c3c0f7abc1fe698681ca6991fdc24864869c26d090389c1f320769"
+    },
+    {
+      "path": "assets/optimized-s3/foods/filled_chocolate_cutface.webp",
+      "bytes": 15658,
+      "sha256": "93abd2784bbb4f471a222633f0c97e7e30612e50474276a0882cc7fd82cf06f8"
+    },
+    {
+      "path": "assets/optimized-s3/foods/filled_chocolate_flesh.webp",
+      "bytes": 20390,
+      "sha256": "56522e2e0e32b53a0a9f43a410e06294488199ff8426540ddd2b6f4d1fcb38e3"
+    },
+    {
+      "path": "assets/optimized-s3/foods/filled_chocolate_gameface.webp",
+      "bytes": 26476,
+      "sha256": "1a88a39c687f4d3b2047c3cbd3237cfcb7e5902ef29d0c3c4bca7f8f3eb62933"
+    },
+    {
+      "path": "assets/optimized-s3/foods/filled_chocolate_whole.webp",
+      "bytes": 48188,
+      "sha256": "89c0bebf65cf774d8784e850466b3b60aa8410035dd7511b92c496f80a245923"
+    },
+    {
+      "path": "assets/optimized-s3/foods/garlic_cutface.webp",
+      "bytes": 46490,
+      "sha256": "7b9ccb13eb451bac4076f2e5f02d19bee17d2f04d8734f6f10ff1e2286ce9581"
+    },
+    {
+      "path": "assets/optimized-s3/foods/garlic_whole.webp",
+      "bytes": 76792,
+      "sha256": "0dcf51b2d61a00424fc9c43911f5abb30b0034ba56ebb5e4f559cd999cf7b94c"
+    },
+    {
+      "path": "assets/optimized-s3/foods/ginger_whole.webp",
+      "bytes": 76404,
+      "sha256": "77b3142694cbb83247ed9d349eb316f07ba5c988c1e901083ed2300a0b9095ea"
+    },
+    {
+      "path": "assets/optimized-s3/foods/kiwi_cutface.webp",
+      "bytes": 48084,
+      "sha256": "d4024c9ecb37b1e3f3f18ae554f045823fcebd9d8857e03f59619e057a5d64c9"
+    },
+    {
+      "path": "assets/optimized-s3/foods/kiwi_flesh.webp",
+      "bytes": 46746,
+      "sha256": "1ce5c75bb216fb40a5eed115e98ef81132515c739fabeae17f8db15e7a17b2a0"
+    },
+    {
+      "path": "assets/optimized-s3/foods/kiwi_whole.webp",
+      "bytes": 80942,
+      "sha256": "a9ddd428bf78ee75c2b6df4b052e68fafbcad54b034ac754d91e02c903d36881"
+    },
+    {
+      "path": "assets/optimized-s3/foods/latiao_cutface.webp",
+      "bytes": 34296,
+      "sha256": "cf93566db7f1b0d315ee456d90b590beda5e10ed75a0f6072882fa2a071e9600"
+    },
+    {
+      "path": "assets/optimized-s3/foods/lotus_root_cutface.webp",
+      "bytes": 40940,
+      "sha256": "9eb86d3e422ae924dfeed2a53a821a257daa6fb2b17c7164b1a517eaf9233f89"
+    },
+    {
+      "path": "assets/optimized-s3/foods/lotus_root_whole.webp",
+      "bytes": 103682,
+      "sha256": "4536e738c7b2151641446b60cce9c84712486663f77a3d4f337b2ebf0ddc27b3"
+    },
+    {
+      "path": "assets/optimized-s3/foods/nougat_cutface.webp",
+      "bytes": 29500,
+      "sha256": "e2d7f096f930fb72e1965296e91a8d02a658ffd988cbfb6237e9e74b00de992a"
+    },
+    {
+      "path": "assets/optimized-s3/foods/nougat_flesh.webp",
+      "bytes": 25030,
+      "sha256": "268353413b4033d182fc988e63e15f93f72438f6c0a7326705b30036ee1de805"
+    },
+    {
+      "path": "assets/optimized-s3/foods/nougat_whole.webp",
+      "bytes": 50356,
+      "sha256": "0101c1a71a51ef61863094d20f156b2a6f4ce0e31395f0464becd038203a6995"
+    },
+    {
+      "path": "assets/optimized-s3/foods/okra_flesh.webp",
+      "bytes": 39958,
+      "sha256": "c1974227aa29965479b96929accee03339ed816703fefd3886b305f34b36717f"
+    },
+    {
+      "path": "assets/optimized-s3/foods/okra_whole.webp",
+      "bytes": 45726,
+      "sha256": "1990dce79e6f9ec46ad8d267816dfc1e4aa3a8b0080ca5e37150a64018c861dd"
+    },
+    {
+      "path": "assets/optimized-s3/foods/orange_whole.webp",
+      "bytes": 74510,
+      "sha256": "a52f8b293675194577553b5ab13988d7142f4971bd45ae174bad7760a727a9c9"
+    },
+    {
+      "path": "assets/optimized-s3/foods/papaya_cutface.webp",
+      "bytes": 44232,
+      "sha256": "7b4045dbb197e392dc0f8b2ffcf0cdaf2bb5fb1be0ed73e045544180a2517a21"
+    },
+    {
+      "path": "assets/optimized-s3/foods/papaya_flesh.webp",
+      "bytes": 46916,
+      "sha256": "6cfcfca28be396ad7227538be78f2e75cd8e300bef3d7c090bce762bfbc5d2a0"
+    },
+    {
+      "path": "assets/optimized-s3/foods/papaya_whole.webp",
+      "bytes": 89122,
+      "sha256": "effc4f70183ea3533079b2d187545c0b6ae398b3a23437a24a5f01a6f07a804c"
+    },
+    {
+      "path": "assets/optimized-s3/foods/peach_cutface.webp",
+      "bytes": 47682,
+      "sha256": "d7aa1a7d26f3f3641a4b44ebd336b868a8dab00bd9ad6846ab1b9bf3d40c1814"
+    },
+    {
+      "path": "assets/optimized-s3/foods/peach_flesh.webp",
+      "bytes": 37842,
+      "sha256": "032a0e104e256afaf1307d155ace3cb32b5c5ce040eecc92c376e159d34181ef"
+    },
+    {
+      "path": "assets/optimized-s3/foods/peach_whole.webp",
+      "bytes": 67206,
+      "sha256": "776df17d20b7797318aa3be246ad22932ed34e0d94e71d6c1550814c755b9f37"
+    },
+    {
+      "path": "assets/optimized-s3/foods/pineapple_whole.webp",
+      "bytes": 113470,
+      "sha256": "7325e264edc4ee467f38991fa6c5a09ceb6912656924162a4e03ac2748deaa8c"
+    },
+    {
+      "path": "assets/optimized-s3/foods/pomegranate_flesh.webp",
+      "bytes": 39010,
+      "sha256": "802be11f9818a0a4d1600076ba22b2f203508ed3a6aab6dd53dc5c7f74a42a07"
+    },
+    {
+      "path": "assets/optimized-s3/foods/pomegranate_whole.webp",
+      "bytes": 61990,
+      "sha256": "8c2e9255f668127e6bc612e0ebd398752901638e194ac4118ad3703d430f60b6"
+    },
+    {
+      "path": "assets/optimized-s3/foods/pumpkin_whole.webp",
+      "bytes": 56296,
+      "sha256": "166cc1b920c16c559a846a0b4af7e9f23f9bdd50184596cb7367d90e8d205e7b"
+    },
+    {
+      "path": "assets/optimized-s3/foods/purple_onion_cutface.webp",
+      "bytes": 52162,
+      "sha256": "ae9e3dca84534c372a70977dc294b076e9a92afc0ab3ed836cd2266b8194205a"
+    },
+    {
+      "path": "assets/optimized-s3/foods/purple_onion_whole.webp",
+      "bytes": 67564,
+      "sha256": "25bc53da81843518b78cbdd228295208c270cad37dbecb14af04ef3ae32ee97b"
+    },
+    {
+      "path": "assets/optimized-s3/foods/purple_sweet_potato_cutface.webp",
+      "bytes": 41440,
+      "sha256": "2e469329600805210344084f382ace66c704e6bf3e5a326b2e87f161755d9a52"
+    },
+    {
+      "path": "assets/optimized-s3/foods/purple_sweet_potato_whole.webp",
+      "bytes": 70128,
+      "sha256": "c83af071275da47c4816315465e245cccdaece16b2027b4ea79543a3f55fcf6d"
+    },
+    {
+      "path": "assets/optimized-s3/foods/red_bean_mochi_cutface.webp",
+      "bytes": 49232,
+      "sha256": "51cb7eeeed7b8fb8686622677a0ca7765126a1703753bc7a022e421a1a6fab48"
+    },
+    {
+      "path": "assets/optimized-s3/foods/red_bean_mochi_flesh.webp",
+      "bytes": 45890,
+      "sha256": "6fdcb2f3cece1b02b0085811338569085e42a3ac5564874c03eeab169168a599"
+    },
+    {
+      "path": "assets/optimized-s3/foods/red_bean_mochi_whole.webp",
+      "bytes": 55798,
+      "sha256": "712a63c378f5ca3aef5a3919e6e45d5c215f3a58ad4aa32fba28ac944e25532d"
+    },
+    {
+      "path": "assets/optimized-s3/foods/red_chili_whole.webp",
+      "bytes": 34504,
+      "sha256": "552b75d1ba891f4eacf772dbc8d361ebd9a873011452d0113f9868cd79bd7899"
+    },
+    {
+      "path": "assets/optimized-s3/foods/starfruit_whole.webp",
+      "bytes": 77996,
+      "sha256": "243233b82344760053d93ab229e2d3a10d4101129a7ece4fc5f91fe64d33b0e3"
+    },
+    {
+      "path": "assets/optimized-s3/foods/strawberry_gameface.webp",
+      "bytes": 61442,
+      "sha256": "441147a9308be93795e1a01c3cd4444149a9da5f4de8bacdf8719dbfe596606c"
+    },
+    {
+      "path": "assets/optimized-s3/foods/swiss_roll_whole.webp",
+      "bytes": 58566,
+      "sha256": "571d86b3ec469a647849b6ab2a9d6e2f90fe9a113ee95cc64d252557b2982799"
+    },
+    {
+      "path": "assets/optimized-s3/foods/taro_cutface.webp",
+      "bytes": 45192,
+      "sha256": "b6d43c0ead6be7ce7f9c9f2e59c72b63983e5bb4fe28c3297295ed8cee36da81"
+    },
+    {
+      "path": "assets/optimized-s3/foods/taro_whole.webp",
+      "bytes": 101410,
+      "sha256": "611992f1b5f6d076105c55c356944217f98cb52eba07c4571dc4e795b717a71a"
+    },
+    {
+      "path": "assets/optimized-s3/foods/toast_cutface.webp",
+      "bytes": 44678,
+      "sha256": "81dde2a6bd6f6ec3b1106ca5ff5eeabd4e061cffabce96329a54707e9491ae67"
+    },
+    {
+      "path": "assets/optimized-s3/foods/toast_whole.webp",
+      "bytes": 74896,
+      "sha256": "1ff18c81f8a2de00543854987a23c1ce65eedb0cd00bf1ac74b98e8570b00d34"
+    },
+    {
+      "path": "assets/optimized-s3/foods/tofu_cutface.webp",
+      "bytes": 15264,
+      "sha256": "edef4d893fea49e1c6233b5a696fa098c8dbb9e90607b58d102f62eeb972cab4"
+    },
+    {
+      "path": "assets/optimized-s3/foods/tofu_whole.webp",
+      "bytes": 46460,
+      "sha256": "623c3ccab9687aa07d09dee5be9d48013c297fd7ae26c5fcfe79b758712a002d"
+    },
+    {
+      "path": "assets/optimized-s3/foods/tomato_flesh.webp",
+      "bytes": 52698,
+      "sha256": "3e5998d3ebca6e9362ceb429918016a206005812708094e77b47aea99be159a8"
+    },
+    {
+      "path": "assets/optimized-s3/foods/watermelon_cutface.webp",
+      "bytes": 55256,
+      "sha256": "d22adcfb30b58248dc62db24ba8beed3364edfc628373664242b978d699f4c97"
+    },
+    {
+      "path": "assets/optimized-s3/foods/watermelon_flesh.webp",
+      "bytes": 55646,
+      "sha256": "f0c0bad657fb152621880ac390619f86f90df81d93da25f6ccf1c78d3bb4a88a"
+    },
+    {
+      "path": "assets/optimized-s3/foods/watermelon_whole.webp",
+      "bytes": 69172,
+      "sha256": "03d527d650bf178c7307d267e1bc2aaebd0923d128640b4a0695e3de9938972f"
+    },
+    {
+      "path": "assets/optimized-s3/foods/yellow_pepper_flesh.webp",
+      "bytes": 35196,
+      "sha256": "fffba37f513fce3265e0ebf941567a8ffa8a3e0ca03d1a9b88023439a30f7de7"
+    },
+    {
+      "path": "assets/optimized-s3/foods/yellow_pepper_whole.webp",
+      "bytes": 72118,
+      "sha256": "5cd09b0e8bf7cbc984b69a12bcf42603eece940bc60f86dcd2be53c062e69e48"
+    },
+    {
+      "path": "assets/optimized-s3/kitchen/board_aqua.webp",
+      "bytes": 198794,
+      "sha256": "ef4fa6406ab7b4902bf281d228cc61f1dcc08d2dbcf5816543a8d0a1ffebf3b1"
+    },
+    {
+      "path": "assets/optimized-s3/kitchen/board_bear_wood.webp",
+      "bytes": 208346,
+      "sha256": "5021236f1eb93d32ed10f170460abf1b1a061fd792fff9a1781f9d9b793528e2"
+    },
+    {
+      "path": "assets/optimized-s3/kitchen/board_cream.webp",
+      "bytes": 37056,
+      "sha256": "80a5ff1e40c676c8326cac8a4c0d215a940b9e7d0547f6b06a6ca0cc693471ee"
+    },
+    {
+      "path": "assets/optimized-s3/kitchen/board_pale_oval.webp",
+      "bytes": 308608,
+      "sha256": "0304f305e384689e23a0472bcc04135820634dac14ec197929d1f615ce38cf75"
+    },
+    {
+      "path": "assets/optimized-s3/kitchen/board_short_handle_wood.webp",
+      "bytes": 341306,
+      "sha256": "0ce89f2a9aa69780c0605144acf49bbf049cce8e0eb5570e38212e0ad3eda026"
+    },
+    {
+      "path": "assets/optimized-s3/kitchen/board_walnut.webp",
+      "bytes": 257236,
+      "sha256": "2afe6bcda1c398f106c9fb86e9ba0b4a9a4a0308e90d650cfc4264a42a7c0941"
+    },
+    {
+      "path": "assets/optimized-s3/kitchen/knife_bread.webp",
+      "bytes": 29862,
+      "sha256": "66acb659a45049f6fb7340b8e8936b51ecad7611cdbfc09306b625c96dffa717"
+    },
+    {
+      "path": "assets/optimized-s3/kitchen/knife_cream_santoku.webp",
+      "bytes": 35140,
+      "sha256": "f260826497e190acbd4b5b4bd431c32d54534e463cf78e7d47df230b01e6990c"
+    },
+    {
+      "path": "assets/optimized-s3/kitchen/knife_navy_chef.webp",
+      "bytes": 46238,
+      "sha256": "15076ef080b646f7e945ff651a395a5ad68936ed2abf874cf0351890d483f9a9"
+    },
+    {
+      "path": "assets/optimized-s3/kitchen/knife_orange_chef.webp",
+      "bytes": 37778,
+      "sha256": "1d7c36769f7ee0c09a66f1c18eb3f0bc0c9ca2b2bb59bf453049477679c2e540"
+    },
+    {
+      "path": "assets/optimized-s3/kitchen/knife_orange_paring.webp",
+      "bytes": 39718,
+      "sha256": "8ccc1cf8ad209895f0c7d3b350cfbc6b279730a3812dc416a5a477dadbe45845"
+    },
+    {
+      "path": "assets/optimized-s3/kitchen/knife_wood_cleaver.webp",
+      "bytes": 58642,
+      "sha256": "2703400c02d78b3fac87f0e755acca54efba78a522f9aadfeb0d5be6ed5d8033"
+    },
+    {
+      "path": "assets/optimized-s3/prep/avocado_half_open.webp",
+      "bytes": 70428,
+      "sha256": "5087897986df552aaa731dcc8b18e4d9ec5ddc77f9287a1369cd3d9d19bb7a28"
+    },
+    {
+      "path": "assets/optimized-s3/prep/avocado_pit.webp",
+      "bytes": 121710,
+      "sha256": "0bf02e529a1fa446e8553c5bd767e320942623ed743ce0f066d9ea15ebfbff24"
+    },
+    {
+      "path": "assets/optimized-s3/prep/avocado_turn_pose.webp",
+      "bytes": 70056,
+      "sha256": "b7a09af8683febafeb5a54dd4b67e46f73b51d491d7b7c5fd0ba8993e9fddc1d"
+    },
+    {
+      "path": "assets/optimized-s3/prep/peach_half_open.webp",
+      "bytes": 100006,
+      "sha256": "52fb2d2e8d6ee628f8df03eab478dca96b5973cef3691ea1dfa50b56e3a71cc5"
+    },
+    {
+      "path": "assets/optimized-s3/prep/peach_pit.webp",
+      "bytes": 84286,
+      "sha256": "604636395c81c648fb24deb4a0084f171bb81c9ddf879f3d9fb0496e85800478"
+    },
+    {
+      "path": "assets/optimized-s3/prep/peach_turn_pose.webp",
+      "bytes": 117224,
+      "sha256": "5fda9877e08f016fb095a89bae698c5580e8249b8a5e294abec4495438e2cabd"
+    },
+    {
+      "path": "assets/optimized-s3/prep/prep_scrap_bowl.webp",
+      "bytes": 70528,
+      "sha256": "496dce62e12ef5a6ec481a37dbfbf17e25c0f1ad5db9aac2ca25972dce0f2ab9"
+    },
+    {
+      "path": "assets/optimized-s3/prep/prep_spoon.webp",
+      "bytes": 23490,
+      "sha256": "120c822613e7e2a7003c69f5bb9b3d1105d6a947753327196c254e7c71b4dd62"
+    },
+    {
+      "path": "assets/thumbs-s3/apple-homeThumb.webp",
+      "bytes": 10494,
+      "sha256": "32fd452e555ec172a7e0fe0c61e3f2e2f8f9db78e06cfabc9db2e17f94a50913"
+    },
+    {
+      "path": "assets/thumbs-s3/apple-pickerThumb.webp",
+      "bytes": 10482,
+      "sha256": "2e80d8b92e42dcbb5b9f6c6b5b19f362801cb0d0c53a4f8efb915c9edab8e76e"
+    },
+    {
+      "path": "assets/thumbs-s3/avocado-homeThumb.webp",
+      "bytes": 7632,
+      "sha256": "a5957e5fcddceb2e65f4f1b2d97759841889164c7762aaa35b2f04dd85d948ee"
+    },
+    {
+      "path": "assets/thumbs-s3/avocado-pickerThumb.webp",
+      "bytes": 6616,
+      "sha256": "c956cefac69e22ebf8af967aad094ef4cf945d2a597b62f52dead449e7255534"
+    },
+    {
+      "path": "assets/thumbs-s3/bamboo_shoot-homeThumb.webp",
+      "bytes": 5556,
+      "sha256": "c96b37d55c5e127d9e222d2cce65b85b40bf74e487fbbc67212d0803a6397a4d"
+    },
+    {
+      "path": "assets/thumbs-s3/bamboo_shoot-pickerThumb.webp",
+      "bytes": 5290,
+      "sha256": "bbc27e08cb76e7a771dbcdde65578761d71797251f6098c70a444d897f5d0fc5"
+    },
+    {
+      "path": "assets/thumbs-s3/beef_ball-homeThumb.webp",
+      "bytes": 13462,
+      "sha256": "617b94cccc43841ae868e30a7f4a975b08314254df24443c5d763fcb01f1a903"
+    },
+    {
+      "path": "assets/thumbs-s3/beef_ball-pickerThumb.webp",
+      "bytes": 12140,
+      "sha256": "5cdd28f81c3279408e4ed73bb4716e24a256571892a0b5aea03b668bfc8c05c0"
+    },
+    {
+      "path": "assets/thumbs-s3/beef_shank-homeThumb.webp",
+      "bytes": 10796,
+      "sha256": "424f55dfae6eb5b868c1539cb4bf70a8ef26360b5e6b4b1e2e0257e64b4f6327"
+    },
+    {
+      "path": "assets/thumbs-s3/beef_shank-pickerThumb.webp",
+      "bytes": 8816,
+      "sha256": "c2e27db694cd5423c3fc5deb59d9abc5924d55bffa89fc88bac5c9f285d85756"
+    },
+    {
+      "path": "assets/thumbs-s3/beetroot-homeThumb.webp",
+      "bytes": 9912,
+      "sha256": "adc540c2f5541042215de1d79731487cd11369c3fad1b91933841f2fd6bd83f9"
+    },
+    {
+      "path": "assets/thumbs-s3/beetroot-pickerThumb.webp",
+      "bytes": 6518,
+      "sha256": "a25de8e763de1d64ad14e0445004d2d104213b2fe72069f1cd379ec2b770300b"
+    },
+    {
+      "path": "assets/thumbs-s3/blue_cheese-homeThumb.webp",
+      "bytes": 7350,
+      "sha256": "38d8eb99838f1df690fdf20d2de59620ac2b4b2f1302882197382f28045ff657"
+    },
+    {
+      "path": "assets/thumbs-s3/blue_cheese-pickerThumb.webp",
+      "bytes": 11456,
+      "sha256": "4b9f19dbdc8d7648121712938f9fcb1c2f4fa04a4e3b802bd7993af3403ab811"
+    },
+    {
+      "path": "assets/thumbs-s3/boiled_egg-homeThumb.webp",
+      "bytes": 8078,
+      "sha256": "159523a2f8d3f45b51a37770c6ea952dac76d4eeb680b70171692619debd2f1e"
+    },
+    {
+      "path": "assets/thumbs-s3/boiled_egg-pickerThumb.webp",
+      "bytes": 4780,
+      "sha256": "a67645460308676f1e684e853726227843384705bf8a0a52fa54780c9b2ab9aa"
+    },
+    {
+      "path": "assets/thumbs-s3/butter-homeThumb.webp",
+      "bytes": 5256,
+      "sha256": "540a46a7a371b45b0370d4456f00b423ceac4967f66e63f1f58b402bd0c25434"
+    },
+    {
+      "path": "assets/thumbs-s3/butter-pickerThumb.webp",
+      "bytes": 4196,
+      "sha256": "d77ecb3781f8345f8e458b06a95ad0c135185775897e4ad5d9bb40b91b5cbe73"
+    },
+    {
+      "path": "assets/thumbs-s3/cabbage-homeThumb.webp",
+      "bytes": 11260,
+      "sha256": "e12abc7ca105f8876a2a9811dad20b824f6cc351b098e940cc7f901dd87bba6c"
+    },
+    {
+      "path": "assets/thumbs-s3/cabbage-pickerThumb.webp",
+      "bytes": 11570,
+      "sha256": "93135e26614a6438970e14e8418f1baa6210bf356f676e00075c152ef6a11a6f"
+    },
+    {
+      "path": "assets/thumbs-s3/camembert-homeThumb.webp",
+      "bytes": 4022,
+      "sha256": "349ae7bdb090b1203779cc5adca675e5ade7141658a1f423b0e0d2fc054cc2a9"
+    },
+    {
+      "path": "assets/thumbs-s3/camembert-pickerThumb.webp",
+      "bytes": 10102,
+      "sha256": "293ee00f17cbda8d7d31b2e879edcf4412a6e9759a90f691c740d5e047848522"
+    },
+    {
+      "path": "assets/thumbs-s3/carrot-homeThumb.webp",
+      "bytes": 9512,
+      "sha256": "a71053fb5fa60fc7db6afd1640973393290747ebe937413dc5d2a531102ba0b9"
+    },
+    {
+      "path": "assets/thumbs-s3/carrot-pickerThumb.webp",
+      "bytes": 5500,
+      "sha256": "4fcea8479edc2cd9a5eb03856f7653d00783b12856e46b3ff8a2a9b0a240239f"
+    },
+    {
+      "path": "assets/thumbs-s3/celery-homeThumb.webp",
+      "bytes": 5212,
+      "sha256": "95ee1d52f4ac011b5424e7aa4d755ea208a897ae940ba6288bdde68c628dbe57"
+    },
+    {
+      "path": "assets/thumbs-s3/celery-pickerThumb.webp",
+      "bytes": 4372,
+      "sha256": "fab1d435c6963fec3be382850481de84177bb4a4099a58d31b9c091a1fdf3ea6"
+    },
+    {
+      "path": "assets/thumbs-s3/century_egg-homeThumb.webp",
+      "bytes": 7802,
+      "sha256": "6a20269b953dbfd9296132aa05dc0ed00b81db43c44a4959c3d5cd765db979a3"
+    },
+    {
+      "path": "assets/thumbs-s3/century_egg-pickerThumb.webp",
+      "bytes": 6692,
+      "sha256": "a9af8b215543ea5e131cb54cf6f642c3b026fa8a22d248a2c83e62f913d05e56"
+    },
+    {
+      "path": "assets/thumbs-s3/cheese-homeThumb.webp",
+      "bytes": 4730,
+      "sha256": "203ca34bf13addc35d28d2a42e017a81ea8330ee8a724eade932b1fd04ccbb38"
+    },
+    {
+      "path": "assets/thumbs-s3/cheese-pickerThumb.webp",
+      "bytes": 3944,
+      "sha256": "a3177887d640043f5709661782de5013c273a190d5c117d536cdf5448505d7cc"
+    },
+    {
+      "path": "assets/thumbs-s3/chicken_breast-homeThumb.webp",
+      "bytes": 7008,
+      "sha256": "8b07d7fb319371734f471ec534e9d7f79218b2c07deb2bc766a0aba080381e68"
+    },
+    {
+      "path": "assets/thumbs-s3/chicken_breast-pickerThumb.webp",
+      "bytes": 6674,
+      "sha256": "d6dd7125353267dff7e2c501d65d501c576e7b990bc6606f5b6d5f815f455c82"
+    },
+    {
+      "path": "assets/thumbs-s3/corn-homeThumb.webp",
+      "bytes": 11014,
+      "sha256": "ce4fa14bab5fa883bdbfee65b1c0269a7a7b1a76db7453fe783723c81d397558"
+    },
+    {
+      "path": "assets/thumbs-s3/corn-pickerThumb.webp",
+      "bytes": 5510,
+      "sha256": "19309c5cfa7e765c7b96d0207c7563a8b3b78e60be8038655cef28160ef1a563"
+    },
+    {
+      "path": "assets/thumbs-s3/croissant-homeThumb.webp",
+      "bytes": 8298,
+      "sha256": "dc1c91b04b47175760d6fd68a6acc1c188fcd6c55a2979824474b2efc5d1766d"
+    },
+    {
+      "path": "assets/thumbs-s3/croissant-pickerThumb.webp",
+      "bytes": 10636,
+      "sha256": "cc9e9bff070257c032d3ed4a2c9a838bf1663ed432d559e63a6a3a9575ffb607"
+    },
+    {
+      "path": "assets/thumbs-s3/cucumber-homeThumb.webp",
+      "bytes": 10554,
+      "sha256": "ddac22f4e82398c061373a77e11160c6a68a96bfea56274fadab90a74de690e3"
+    },
+    {
+      "path": "assets/thumbs-s3/cucumber-pickerThumb.webp",
+      "bytes": 4544,
+      "sha256": "c29e48f50212260929fb2aeabeb0edb34eb3c509755f55bdb46eaaaf3d3a199d"
+    },
+    {
+      "path": "assets/thumbs-s3/dragonfruit-homeThumb.webp",
+      "bytes": 11886,
+      "sha256": "b82d578ed8fc2b7fb3aa2177285b26e118140e9ad3c5466eaf37c7d31d18f94b"
+    },
+    {
+      "path": "assets/thumbs-s3/dragonfruit-pickerThumb.webp",
+      "bytes": 8096,
+      "sha256": "d24421c5b91637463468ef3e49a4b5ee6ad90eec7908c0a75c30a72dc6ba15bf"
+    },
+    {
+      "path": "assets/thumbs-s3/eggplant-homeThumb.webp",
+      "bytes": 9170,
+      "sha256": "56844fc20439ca903aea84b101187abfd13ab97b0e38b664f9e8ec60d4cdd225"
+    },
+    {
+      "path": "assets/thumbs-s3/eggplant-pickerThumb.webp",
+      "bytes": 4432,
+      "sha256": "7f8b727b01cc8614cd9b876fc0d54397a843a2d9561ee8c8f654d42ee94db2d2"
+    },
+    {
+      "path": "assets/thumbs-s3/fig-homeThumb.webp",
+      "bytes": 11828,
+      "sha256": "6c0d02182813dd9617ae793feec5dc50046b3209845c8024d3f5ad696c71af6f"
+    },
+    {
+      "path": "assets/thumbs-s3/fig-pickerThumb.webp",
+      "bytes": 5352,
+      "sha256": "2066f5323a27b4c965b3435e8bebf5bd270b7aad81f607d3a08c334ed01d6c90"
+    },
+    {
+      "path": "assets/thumbs-s3/filled_chocolate-homeThumb.webp",
+      "bytes": 4086,
+      "sha256": "50e651db4e009d3f9d68993eec706defe7308cd7ead23e1c4abc8889ff3abfaf"
+    },
+    {
+      "path": "assets/thumbs-s3/filled_chocolate-pickerThumb.webp",
+      "bytes": 3744,
+      "sha256": "6578928b55982d56f99d32ff856e6005a712fb1f12e13e06791a89c8d88bb1d6"
+    },
+    {
+      "path": "assets/thumbs-s3/fish_ball-homeThumb.webp",
+      "bytes": 11816,
+      "sha256": "420181a986c82e3940569ffa419da9cad75e81372460870529ed2ac56e7bd3ee"
+    },
+    {
+      "path": "assets/thumbs-s3/fish_ball-pickerThumb.webp",
+      "bytes": 12396,
+      "sha256": "51ec0d64dd02fd687aef2a6a43828a27949074ebd8327433b53b7358b2567e7c"
+    },
+    {
+      "path": "assets/thumbs-s3/garlic-homeThumb.webp",
+      "bytes": 10580,
+      "sha256": "6db1220ff2aa0be949bbdc8475fc4ed071024dc2f2b34a47fec6fb38d5e4b14f"
+    },
+    {
+      "path": "assets/thumbs-s3/garlic-pickerThumb.webp",
+      "bytes": 7560,
+      "sha256": "200cb0c132a3180abd6a6d2439aa5acebc140783e04ab2b71a4e8f12dd8cbee3"
+    },
+    {
+      "path": "assets/thumbs-s3/ginger-homeThumb.webp",
+      "bytes": 8206,
+      "sha256": "af1fe1ad86b80533502957c6663d3bf83d318622df03a72cda6a8d054b82ed62"
+    },
+    {
+      "path": "assets/thumbs-s3/ginger-pickerThumb.webp",
+      "bytes": 5816,
+      "sha256": "3578139bf170eb813947daa10f82e28e8ccca35f6193920e9b3d0ff7a802e1c1"
+    },
+    {
+      "path": "assets/thumbs-s3/kiwi-homeThumb.webp",
+      "bytes": 9924,
+      "sha256": "34fca2fcb9ce4f6f001bb2c1e3da85fa2a960e6f3e90b478e38f96efff1056f7"
+    },
+    {
+      "path": "assets/thumbs-s3/kiwi-pickerThumb.webp",
+      "bytes": 8942,
+      "sha256": "1b321029f021ce1bb991b270a0d52991ac450cc6f6b5cfa51deddd7b9ab24ee4"
+    },
+    {
+      "path": "assets/thumbs-s3/latiao-homeThumb.webp",
+      "bytes": 6946,
+      "sha256": "2c1a6416e32709ac3528c898c82e28e5df22d81a461cb6238c325de70b4b592f"
+    },
+    {
+      "path": "assets/thumbs-s3/latiao-pickerThumb.webp",
+      "bytes": 3998,
+      "sha256": "436cab8fcaed1973863bab458ce5d458b815217d6212edda5539744215abc6ac"
+    },
+    {
+      "path": "assets/thumbs-s3/lemon-homeThumb.webp",
+      "bytes": 12392,
+      "sha256": "bf660edc748f2ea769c5abfdc783230a1e19b27149504aef123d306faa4ba45a"
+    },
+    {
+      "path": "assets/thumbs-s3/lemon-pickerThumb.webp",
+      "bytes": 7258,
+      "sha256": "b8bc1da3631086bd044d7f076884cb601d85bcda65e0985596e232ca662d71ea"
+    },
+    {
+      "path": "assets/thumbs-s3/lotus_root-homeThumb.webp",
+      "bytes": 8992,
+      "sha256": "f6c31f13a1fa211b17f9c6545314389a67eda1f56d6868f7107f0ff9e1f3c760"
+    },
+    {
+      "path": "assets/thumbs-s3/lotus_root-pickerThumb.webp",
+      "bytes": 6296,
+      "sha256": "7c3e7d00e71e5b680e9295004099e6e6df5f8425eeec7fa7d045efe2b2e3671f"
+    },
+    {
+      "path": "assets/thumbs-s3/luncheon_meat-homeThumb.webp",
+      "bytes": 6012,
+      "sha256": "591d30e4a409e754ef4ca2ca0eae7dc680322471dbfec487df219ce5d585bc0b"
+    },
+    {
+      "path": "assets/thumbs-s3/luncheon_meat-pickerThumb.webp",
+      "bytes": 5770,
+      "sha256": "b479d2e7477523a0889249dbb55fa946571e9bef573976c83d17852b604f50a8"
+    },
+    {
+      "path": "assets/thumbs-s3/macaron-homeThumb.webp",
+      "bytes": 9204,
+      "sha256": "be4b5e5080111ce27147120d971bad601ac49e2bd4ea2f3dddd24fbc9f4b74ea"
+    },
+    {
+      "path": "assets/thumbs-s3/macaron-pickerThumb.webp",
+      "bytes": 12892,
+      "sha256": "7a0e44a858b4bb7fb3e996da57fb29ea743f5056ab7b4025b919ef2f03567a29"
+    },
+    {
+      "path": "assets/thumbs-s3/mackerel-homeThumb.webp",
+      "bytes": 4960,
+      "sha256": "46cce53a4867f9ee5a173b2654950c6a2173e0d058b71659a346b52891527695"
+    },
+    {
+      "path": "assets/thumbs-s3/mackerel-pickerThumb.webp",
+      "bytes": 6684,
+      "sha256": "96c377d19e4bee075e8e3a987953621411fb66af84b4b7c468e4d61b581a5a8f"
+    },
+    {
+      "path": "assets/thumbs-s3/melon-homeThumb.webp",
+      "bytes": 14078,
+      "sha256": "e2783fa8fdb06a94334bbc8a30697a00dbc9ecaa051dd6558a10dd9263d15fce"
+    },
+    {
+      "path": "assets/thumbs-s3/melon-pickerThumb.webp",
+      "bytes": 11300,
+      "sha256": "b3054b073a659edf2bc89ceee8a61622b718d00248b714b09d6c0b17049afe89"
+    },
+    {
+      "path": "assets/thumbs-s3/milk_pudding-homeThumb.webp",
+      "bytes": 2922,
+      "sha256": "cc5b9fd2a59f83a33be8d73c1b48db6f90821f291c812987925c6e4e9de73eab"
+    },
+    {
+      "path": "assets/thumbs-s3/milk_pudding-pickerThumb.webp",
+      "bytes": 3122,
+      "sha256": "a715cc8e06b710c0f8ee4f98ccfc246b27de2d860cace81d177485df21e01fc9"
+    },
+    {
+      "path": "assets/thumbs-s3/mille_crepe-homeThumb.webp",
+      "bytes": 4794,
+      "sha256": "33e8e09827bfbaeabedf4edba0c3d107787c804f0dd4b03ebc020e9d0ac66678"
+    },
+    {
+      "path": "assets/thumbs-s3/mille_crepe-pickerThumb.webp",
+      "bytes": 5728,
+      "sha256": "1db73de987807ceb3dd0af2ff459286375301d9ab74bc3837060bf259f40eb78"
+    },
+    {
+      "path": "assets/thumbs-s3/mozzarella_ball-homeThumb.webp",
+      "bytes": 10196,
+      "sha256": "391feed1f6e753639d1af950dadc00a58c84ad51008c3cfebea35b23b8de4d34"
+    },
+    {
+      "path": "assets/thumbs-s3/mozzarella_ball-pickerThumb.webp",
+      "bytes": 9648,
+      "sha256": "224b067028ff30a48ba22f820119f985ab60c05c0116cdddff860865408acaee"
+    },
+    {
+      "path": "assets/thumbs-s3/nougat-homeThumb.webp",
+      "bytes": 8746,
+      "sha256": "b62bb756ca0e387961ef6cc0a0a60405f0fa768ce0d52e27e2119e2b13d48add"
+    },
+    {
+      "path": "assets/thumbs-s3/nougat-pickerThumb.webp",
+      "bytes": 4486,
+      "sha256": "e9c8728eee26147494393d6d268c5ff806e3b8b09851f1b62532ba76de1fd37d"
+    },
+    {
+      "path": "assets/thumbs-s3/okra-homeThumb.webp",
+      "bytes": 9886,
+      "sha256": "341806582034999ab890f94098ea3eef758572224c0ef822c9397b910d3e6bcd"
+    },
+    {
+      "path": "assets/thumbs-s3/okra-pickerThumb.webp",
+      "bytes": 3410,
+      "sha256": "3afc02cb9aba3cc59a3655d2cf13bdddb45d7d37450d14fc802df47af9a0599e"
+    },
+    {
+      "path": "assets/thumbs-s3/orange-homeThumb.webp",
+      "bytes": 12926,
+      "sha256": "3453cd04012e650ba8485ad63e43967f445df54c06c890f520c1aa372f55c04b"
+    },
+    {
+      "path": "assets/thumbs-s3/orange-pickerThumb.webp",
+      "bytes": 13906,
+      "sha256": "769091e2e407b3145e415f898596542c8d48b45c6b30ee95c378da39dccde293"
+    },
+    {
+      "path": "assets/thumbs-s3/papaya-homeThumb.webp",
+      "bytes": 8554,
+      "sha256": "25fc7b5a5dc195374f3fac7760bc29b59016771462eb6f316f06b528dffd18ee"
+    },
+    {
+      "path": "assets/thumbs-s3/papaya-pickerThumb.webp",
+      "bytes": 5490,
+      "sha256": "0efe8d8a55f90c572d4955f29562cf3a290eb06fcd7b61bc2245656701c805c8"
+    },
+    {
+      "path": "assets/thumbs-s3/peach-homeThumb.webp",
+      "bytes": 10662,
+      "sha256": "c089cbce7f3dd5f5196a0fb10b415dcc4431e9c6398e4b744a04554bf26a0e1d"
+    },
+    {
+      "path": "assets/thumbs-s3/peach-pickerThumb.webp",
+      "bytes": 8014,
+      "sha256": "f053d550aed0cf461f43ef1c54310a71e3edb7dd5d1aef55fe24a81eb0e57496"
+    },
+    {
+      "path": "assets/thumbs-s3/pineapple-homeThumb.webp",
+      "bytes": 9776,
+      "sha256": "0be6812cd9ad308943e9df8ad7756272caadba24646e82d8402b866c81295bf1"
+    },
+    {
+      "path": "assets/thumbs-s3/pineapple-pickerThumb.webp",
+      "bytes": 7388,
+      "sha256": "89e331710a69513c0c8e717b5bf0142f8d6d470fcfe0c5078120045bc342bd44"
+    },
+    {
+      "path": "assets/thumbs-s3/pomegranate-homeThumb.webp",
+      "bytes": 15056,
+      "sha256": "9a74282bd76f397c3d39c51c4522a8b244d8e3e30603512b1f5c38037fb68fb2"
+    },
+    {
+      "path": "assets/thumbs-s3/pomegranate-pickerThumb.webp",
+      "bytes": 8346,
+      "sha256": "22ecc0b58ddea53c3fb6a7710e4fe01ed5c6238201e9ca76ffbfb747a30fe387"
+    },
+    {
+      "path": "assets/thumbs-s3/pork_belly-homeThumb.webp",
+      "bytes": 6678,
+      "sha256": "b1548eb640eb4c00fb3ac83ede710e96a296927f603e3de3e919598d21676bab"
+    },
+    {
+      "path": "assets/thumbs-s3/pork_belly-pickerThumb.webp",
+      "bytes": 5542,
+      "sha256": "7f51314f5a90f3d1bd3f444916770d489cbe399cbde7d854867cdc1ddec2ad0a"
+    },
+    {
+      "path": "assets/thumbs-s3/pumpkin-homeThumb.webp",
+      "bytes": 13120,
+      "sha256": "fafe5b93c479afcdbc324e4ef57c9975032c10425259a3c3798b73162cdc2fb4"
+    },
+    {
+      "path": "assets/thumbs-s3/pumpkin-pickerThumb.webp",
+      "bytes": 8762,
+      "sha256": "ed41b5244cec2f66cba510bca96240166f2da1b945410c7a9a7dc9d79af7aa64"
+    },
+    {
+      "path": "assets/thumbs-s3/purple_onion-homeThumb.webp",
+      "bytes": 10920,
+      "sha256": "93d572668d07cb9dba239247e626f6d10b6f37d98f13e68a769c99873c6c03c7"
+    },
+    {
+      "path": "assets/thumbs-s3/purple_onion-pickerThumb.webp",
+      "bytes": 8916,
+      "sha256": "143716a07f361a1b8dbecefbf60c5580f0c3e9381ecc48448a59d66ed256c70f"
+    },
+    {
+      "path": "assets/thumbs-s3/purple_sweet_potato-homeThumb.webp",
+      "bytes": 7622,
+      "sha256": "48e02189b05af92b07c0443be4b7857a28f438a839cd5839ed432b4f7f81325a"
+    },
+    {
+      "path": "assets/thumbs-s3/purple_sweet_potato-pickerThumb.webp",
+      "bytes": 4074,
+      "sha256": "2f340cbad7ac869bc252a6921eaef1c512cf5ce8f87826701e6d8a44be04b691"
+    },
+    {
+      "path": "assets/thumbs-s3/red_bean_mochi-homeThumb.webp",
+      "bytes": 11128,
+      "sha256": "4cd562c47a7264acdaed50446772df210f4f7bfa3f3661341d601f9b5d2b0dd7"
+    },
+    {
+      "path": "assets/thumbs-s3/red_bean_mochi-pickerThumb.webp",
+      "bytes": 10506,
+      "sha256": "b84ec4a2192f87d90c5bd0bcf25daadb291e654cd056a5474db15c88df4a793c"
+    },
+    {
+      "path": "assets/thumbs-s3/red_chili-homeThumb.webp",
+      "bytes": 9602,
+      "sha256": "e808ae378f559045aed92136430eeb8ad43e09370c0c32c726d6835b535cf348"
+    },
+    {
+      "path": "assets/thumbs-s3/red_chili-pickerThumb.webp",
+      "bytes": 3420,
+      "sha256": "a110dec0c1c20acff38f5196039cebec02cc3816fc44ba40da65ca20e5b1e6d0"
+    },
+    {
+      "path": "assets/thumbs-s3/salmon-homeThumb.webp",
+      "bytes": 8664,
+      "sha256": "e7a9d45bc93f23e8373370a1d90f9f80f820b81ea910eef299384c4ebe9d06f0"
+    },
+    {
+      "path": "assets/thumbs-s3/salmon-pickerThumb.webp",
+      "bytes": 6568,
+      "sha256": "b95ecaa1fc5d40089f1ef764a37e9c4b819532203bbf36c1e57f6cc6eeee0be7"
+    },
+    {
+      "path": "assets/thumbs-s3/shiitake-homeThumb.webp",
+      "bytes": 5602,
+      "sha256": "8e474498578078b2e94d89d0238091447d30adab2dead8404cc4b06c6d5d9c29"
+    },
+    {
+      "path": "assets/thumbs-s3/shiitake-pickerThumb.webp",
+      "bytes": 15888,
+      "sha256": "a9706a7db51c44bc86f1242147816b2299857fe47aea1897f4fde3fa6a352e6e"
+    },
+    {
+      "path": "assets/thumbs-s3/shrimp-homeThumb.webp",
+      "bytes": 8514,
+      "sha256": "b7d3f57c3fe4bf5f356275458316ceb25e4968c457945096da4c20df196f0aaa"
+    },
+    {
+      "path": "assets/thumbs-s3/shrimp-pickerThumb.webp",
+      "bytes": 8466,
+      "sha256": "6185b230e13e22c0b690558205f043cfdf662bbd407e5c02969de0d28cee856a"
+    },
+    {
+      "path": "assets/thumbs-s3/spiced_tofu_dry-homeThumb.webp",
+      "bytes": 4162,
+      "sha256": "070ba9dbaa022e4420cf59996652a35652bfcfb5e9675ee674df2df0699b36bd"
+    },
+    {
+      "path": "assets/thumbs-s3/spiced_tofu_dry-pickerThumb.webp",
+      "bytes": 11214,
+      "sha256": "43b8f27125c3307979859a42ccccec0e0961cc7f48ba0b2e8e9deb0ea6bf6875"
+    },
+    {
+      "path": "assets/thumbs-s3/starfruit-homeThumb.webp",
+      "bytes": 8690,
+      "sha256": "8d70b2fc4facd2f6902b095373f439363ad60b8ef3597a1d51dd213bf406b881"
+    },
+    {
+      "path": "assets/thumbs-s3/starfruit-pickerThumb.webp",
+      "bytes": 6236,
+      "sha256": "3350b96a721c31acd64f505ff308a61857dec9ac732edd926fc293e67bdc30a2"
+    },
+    {
+      "path": "assets/thumbs-s3/strawberry-homeThumb.webp",
+      "bytes": 9872,
+      "sha256": "1175aa01ee2342d13d91a0d8d65d53f5d18ae528140727e9a0fc00ffd510094a"
+    },
+    {
+      "path": "assets/thumbs-s3/strawberry-pickerThumb.webp",
+      "bytes": 9432,
+      "sha256": "80e8b588372ce52992da322c47b7c5ba04e5c4fc44e8288ff3c85f0ca848d7c3"
+    },
+    {
+      "path": "assets/thumbs-s3/swiss_roll-homeThumb.webp",
+      "bytes": 10534,
+      "sha256": "95cd152a6fdc61b1efb37653140f256dc06f5b932ed1e765341f44b560e7970c"
+    },
+    {
+      "path": "assets/thumbs-s3/swiss_roll-pickerThumb.webp",
+      "bytes": 4460,
+      "sha256": "39a6e064484a3c7afab3442d422e30b35a54815da8ea74d84c00a8d05c6792cc"
+    },
+    {
+      "path": "assets/thumbs-s3/taro-homeThumb.webp",
+      "bytes": 10866,
+      "sha256": "1b29351524a755232f1c7b4bd7b14048b0fe6b21d9027adc1fc992a4a6837d11"
+    },
+    {
+      "path": "assets/thumbs-s3/taro-pickerThumb.webp",
+      "bytes": 8620,
+      "sha256": "56c07a143ee3d0044ea42e1f77414f211b9e9276491b4d3ea0f67102d43e34da"
+    },
+    {
+      "path": "assets/thumbs-s3/toast-homeThumb.webp",
+      "bytes": 10764,
+      "sha256": "9e9c4346c228e2fe7c22d33db0c00c6fc342499a11373c29caff3cb3874d1acb"
+    },
+    {
+      "path": "assets/thumbs-s3/toast-pickerThumb.webp",
+      "bytes": 4922,
+      "sha256": "801a2b6d183a483d5a17e2b08a510cd39d2fabc5a59c6f560daa90cf07c7018f"
+    },
+    {
+      "path": "assets/thumbs-s3/tofu-homeThumb.webp",
+      "bytes": 5104,
+      "sha256": "2892eff8fbca30664494a1b23f629ad1f61b0c8e637f8cb9c369486a0c9815be"
+    },
+    {
+      "path": "assets/thumbs-s3/tofu-pickerThumb.webp",
+      "bytes": 5922,
+      "sha256": "1489111ac797900a67f6e189b88d2f9cdf837f3d29c118c81bd3bda9daa44e7c"
+    },
+    {
+      "path": "assets/thumbs-s3/tofu_puff-homeThumb.webp",
+      "bytes": 12804,
+      "sha256": "72488618304023e191a66cb44634dee852e3dfddbef432dea2f88ac4ab430cac"
+    },
+    {
+      "path": "assets/thumbs-s3/tofu_puff-pickerThumb.webp",
+      "bytes": 13602,
+      "sha256": "b08010f67750bbf5854714a0363879f3ca34f278c885517aebbdfea11bb82735"
+    },
+    {
+      "path": "assets/thumbs-s3/tomato-homeThumb.webp",
+      "bytes": 10452,
+      "sha256": "973cee80334cf449c45c054cb718d66f583c4d8e431d84856421d6b26fae8f19"
+    },
+    {
+      "path": "assets/thumbs-s3/tomato-pickerThumb.webp",
+      "bytes": 8452,
+      "sha256": "457a53f70a3b4f4d61eee9bce5b2be727452e8c8cb9dbab64134c2c393943047"
+    },
+    {
+      "path": "assets/thumbs-s3/watermelon-homeThumb.webp",
+      "bytes": 11624,
+      "sha256": "342c73c033806201fd33420c94099ded8edc59cd389c43fdefe0e362f6b9aca2"
+    },
+    {
+      "path": "assets/thumbs-s3/watermelon-pickerThumb.webp",
+      "bytes": 7602,
+      "sha256": "9b02e3eab4dd10603003322a2f818f347c40c16740360ca98ae6311df741f905"
+    },
+    {
+      "path": "assets/thumbs-s3/yellow_pepper-homeThumb.webp",
+      "bytes": 10032,
+      "sha256": "3d0b5249020a65c2d351d06c0b1b5a9beb0dcead89bcfdbfa28dee0fc69f1229"
+    },
+    {
+      "path": "assets/thumbs-s3/yellow_pepper-pickerThumb.webp",
+      "bytes": 8564,
+      "sha256": "5132f6f12405c0a323d6ebc375c436594a95f3d7e3d373e18f79d4d47d03194e"
+    },
+    {
+      "path": "audio-s3-recipes.json",
+      "bytes": 521713,
+      "sha256": "327fa0020a4e43fad3c1a745a799dc0099957852a44a2e5c0fbc746e4895d853"
+    },
+    {
+      "path": "audio.js",
+      "bytes": 13759,
+      "sha256": "7fc0a4b1355fb9ba980b9d256e708aabe00f481e017a01f4a70e894e3e2133ad"
+    },
+    {
+      "path": "build-info.json",
+      "bytes": 320,
+      "sha256": "061041e6a90591dcc5d7f16b792040e3d08a7799c348839f04e07bcf8b90bd05"
+    },
+    {
+      "path": "engine.js",
+      "bytes": 21328,
+      "sha256": "bd6538e369d28eb38d83f4706b5803b50c549e2f13325d92c412a8f5e35e081d"
+    },
+    {
+      "path": "fullscreen.js",
+      "bytes": 2386,
+      "sha256": "795484094a906d13b68c7c3665f6ff3a4b2d564fa7b331f2efdcf8ca81c8954c"
+    },
+    {
+      "path": "geometry.js",
+      "bytes": 999,
+      "sha256": "3387b5a905734c99361c4e4941177ea97f2f70b966666461cc4fd74386b9ed6e"
+    },
+    {
+      "path": "home-demo.js",
+      "bytes": 2234,
+      "sha256": "ab26d6de5bbc8059770659ea8be1d6c2d553ea39a43d9328c79fc6516a962d35"
+    },
+    {
+      "path": "index.html",
+      "bytes": 5349,
+      "sha256": "4f5d3e293ae14084cc1bf61b90219bfbd29fb4584fd3359fdd931636c0fd74e6"
+    },
+    {
+      "path": "licenses/Arphic-Public-License-zh_CN.txt",
+      "bytes": 5806,
+      "sha256": "1038e6570c1454456cae551164d0a8e41c638fb4841ff9f37d257307e5febbd4"
+    },
+    {
+      "path": "licenses/Arphic-Public-License.txt",
+      "bytes": 6901,
+      "sha256": "3a5e90c0957524a89e48203febcd4492ca4393678abaa7e5b4d70f3ff32b386d"
+    },
+    {
+      "path": "licenses/NOTICE.txt",
+      "bytes": 648,
+      "sha256": "3aa69425a5e4a1f9d6182e2a4c25b223c56644a856b50ca612104341b19b1d1d"
+    },
+    {
+      "path": "licenses/d3-polygon-ISC.txt",
+      "bytes": 731,
+      "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+    },
+    {
+      "path": "pit-geometry.js",
+      "bytes": 372,
+      "sha256": "804340bf3a797e3f95752874d90a54094cddaf77b530f5ad98b61d0bb2c99582"
+    },
+    {
+      "path": "renderer.js",
+      "bytes": 35782,
+      "sha256": "e821e6a1fcb48095dcbd382c922a473f3490cf4c6c41ebdaecd264ec9046b2ee"
+    },
+    {
+      "path": "resources.js",
+      "bytes": 1882,
+      "sha256": "8dfc46b687f7c3ef8969f4b630dccc4fbd284b919dfbb6f2eaa3e7d1ac5b1db8"
+    },
+    {
+      "path": "sections.js",
+      "bytes": 26014,
+      "sha256": "b33b5b5cc277c6b63062a6a410d38585cfe6d8d7881c5a5cae5a8d642c4dcdac"
+    },
+    {
+      "path": "style.css",
+      "bytes": 28610,
+      "sha256": "62557bee61ef5789d041ad91176b3a44cf873a59793bd1aace9a2600e47d6d7b"
+    },
+    {
+      "path": "tutorials.js",
+      "bytes": 2099,
+      "sha256": "721512a3fbc5fa7de47c030fd0c49dc375eb4124cd7982c9821b99762caa26fb"
+    },
+    {
+      "path": "void-geometry.js",
+      "bytes": 1333,
+      "sha256": "67365b84be3e7b0da9e6660ee51d3d959b032371b3200540c0ec1fafb0652087"
+    },
+    {
+      "path": "volume.js",
+      "bytes": 28685,
+      "sha256": "6dc325fedb8a4734cfd3e8b493823ebbf3f1d13343acabd9ae36e785176cb4f2"
+    },
+    {
+      "path": "world-scale.js",
+      "bytes": 631,
+      "sha256": "89fd66ef59bb13124951a0cfe5437025b2efec0af1682363e6c3faa3b0b0e29d"
+    }
+  ],
+  "total_bytes": 20458979,
+  "uploaded": false,
+  "pages_url": null,
+  "real_browser_phone_mainland_wechat": "not_tested"
+}

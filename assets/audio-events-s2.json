@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "scope": "SLICE S2 pit preparation events only",
+  "source_method": "Original non-tonal stochastic material foley synthesis; no external samples.",
+  "bgm_sha256_unchanged": "47664ce777e3ae74743b2a98c4639894ac7f0b987463af127759788c266262f2",
+  "events": {
+    "blocked": {
+      "gain": 0.42,
+      "throttleMs": 170,
+      "maxVoices": 1,
+      "gestureBound": false,
+      "duckGain": 0.82,
+      "duckHoldMs": 90,
+      "target": "刀刃轻轻受阻后收回：短、钝、安静，不是果核裂开或普通切片。",
+      "trigger": "blockedByPit; only after actual pit collision, no normal contact/separate sound.",
+      "files": [
+        "assets/audio-s2/blocked-0.mp3",
+        "assets/audio-s2/blocked-1.mp3",
+        "assets/audio-s2/blocked-2.mp3"
+      ],
+      "masters": [
+        "originals/audio-s2/blocked-0.wav",
+        "originals/audio-s2/blocked-1.wav",
+        "originals/audio-s2/blocked-2.wav"
+      ],
+      "durationMs": [
+        110.41,
+        114.42,
+        118.46
+      ],
+      "loop": false,
+      "listening_status": "not_tested",
+      "source_record": {
+        "method": "self_created_non_tonal_granular_foley",
+        "author_or_creator": "Codex for SLICE S2",
+        "source_note": "scripts/make_audio_s2.py: independently filtered stochastic grains and pressure/friction envelopes; no sampled music or third-party recordings.",
+        "license_or_self_created_statement": "Original synthesized project assets, no third-party sample licensing.",
+        "date": "2026-11-16",
+        "edits": "DC offset removal, short fades, event-specific low peak, 96kbps mono MP3 encoding."
+      }
+    },
+    "cut-around": {
+      "gain": 0.37,
+      "throttleMs": 135,
+      "maxVoices": 1,
+      "gestureBound": true,
+      "duckGain": 0.88,
+      "duckHoldMs": 100,
+      "target": "沿皮肉绕核的短摩擦，连续手势用小片段，不逐帧重播。",
+      "trigger": "prep_cut_around progress increased while pointer held; stop source at pointerup/cancel.",
+      "files": [
+        "assets/audio-s2/cut-around-0.mp3",
+        "assets/audio-s2/cut-around-1.mp3",
+        "assets/audio-s2/cut-around-2.mp3"
+      ],
+      "masters": [
+        "originals/audio-s2/cut-around-0.wav",
+        "originals/audio-s2/cut-around-1.wav",
+        "originals/audio-s2/cut-around-2.wav"
+      ],
+      "durationMs": [
+        148.8,
+        154.22,
+        159.66
+      ],
+      "loop": false,
+      "listening_status": "not_tested",
+      "source_record": {
+        "method": "self_created_non_tonal_granular_foley",
+        "author_or_creator": "Codex for SLICE S2",
+        "source_note": "scripts/make_audio_s2.py: independently filtered stochastic grains and pressure/friction envelopes; no sampled music or third-party recordings.",
+        "license_or_self_created_statement": "Original synthesized project assets, no third-party sample licensing.",
+        "date": "2026-11-16",
+        "edits": "DC offset removal, short fades, event-specific low peak, 96kbps mono MP3 encoding."
+      }
+    },
+    "open": {
+      "gain": 0.43,
+      "throttleMs": 300,
+      "maxVoices": 1,
+      "gestureBound": false,
+      "duckGain": 0.8,
+      "duckHoldMs": 130,
+      "target": "已绕切果肉的轻扭和柔软分离，克制湿感，不夸张挤水。",
+      "trigger": "one prep_open transition after full around-cut progress.",
+      "files": [
+        "assets/audio-s2/open-0.mp3",
+        "assets/audio-s2/open-1.mp3",
+        "assets/audio-s2/open-2.mp3"
+      ],
+      "masters": [
+        "originals/audio-s2/open-0.wav",
+        "originals/audio-s2/open-1.wav",
+        "originals/audio-s2/open-2.wav"
+      ],
+      "durationMs": [
+        196.8,
+        203.97,
+        211.16
+      ],
+      "loop": false,
+      "listening_status": "not_tested",
+      "source_record": {
+        "method": "self_created_non_tonal_granular_foley",
+        "author_or_creator": "Codex for SLICE S2",
+        "source_note": "scripts/make_audio_s2.py: independently filtered stochastic grains and pressure/friction envelopes; no sampled music or third-party recordings.",
+        "license_or_self_created_statement": "Original synthesized project assets, no third-party sample licensing.",
+        "date": "2026-11-16",
+        "edits": "DC offset removal, short fades, event-specific low peak, 96kbps mono MP3 encoding."
+      }
+    },
+    "extract": {
+      "gain": 0.39,
+      "throttleMs": 250,
+      "maxVoices": 1,
+      "gestureBound": false,
+      "duckGain": 0.84,
+      "duckHoldMs": 100,
+      "target": "勺托或成熟离核桃果核松脱的短轻分离；不碎核、不拔塞子。",
+      "trigger": "pitReleased only once, after pit is visible and release threshold crossed.",
+      "files": [
+        "assets/audio-s2/extract-0.mp3",
+        "assets/audio-s2/extract-1.mp3",
+        "assets/audio-s2/extract-2.mp3"
+      ],
+      "masters": [
+        "originals/audio-s2/extract-0.wav",
+        "originals/audio-s2/extract-1.wav",
+        "originals/audio-s2/extract-2.wav"
+      ],
+      "durationMs": [
+        163.2,
+        169.16,
+        175.1
+      ],
+      "loop": false,
+      "listening_status": "not_tested",
+      "source_record": {
+        "method": "self_created_non_tonal_granular_foley",
+        "author_or_creator": "Codex for SLICE S2",
+        "source_note": "scripts/make_audio_s2.py: independently filtered stochastic grains and pressure/friction envelopes; no sampled music or third-party recordings.",
+        "license_or_self_created_statement": "Original synthesized project assets, no third-party sample licensing.",
+        "date": "2026-11-16",
+        "edits": "DC offset removal, short fades, event-specific low peak, 96kbps mono MP3 encoding."
+      }
+    },
+    "bowl-drop": {
+      "gain": 0.4,
+      "throttleMs": 350,
+      "maxVoices": 1,
+      "gestureBound": false,
+      "duckGain": 0.87,
+      "duckHoldMs": 100,
+      "target": "果核轻落小厨余碗：一次柔钝接触与极短回声，低于主食材声。",
+      "trigger": "pitStored once at actual bowl contact, not at start of flight.",
+      "files": [
+        "assets/audio-s2/bowl-drop-0.mp3",
+        "assets/audio-s2/bowl-drop-1.mp3",
+        "assets/audio-s2/bowl-drop-2.mp3"
+      ],
+      "masters": [
+        "originals/audio-s2/bowl-drop-0.wav",
+        "originals/audio-s2/bowl-drop-1.wav",
+        "originals/audio-s2/bowl-drop-2.wav"
+      ],
+      "durationMs": [
+        216.01,
+        223.88,
+        231.75
+      ],
+      "loop": false,
+      "listening_status": "not_tested",
+      "source_record": {
+        "method": "self_created_non_tonal_granular_foley",
+        "author_or_creator": "Codex for SLICE S2",
+        "source_note": "scripts/make_audio_s2.py: independently filtered stochastic grains and pressure/friction envelopes; no sampled music or third-party recordings.",
+        "license_or_self_created_statement": "Original synthesized project assets, no third-party sample licensing.",
+        "date": "2026-11-16",
+        "edits": "DC offset removal, short fades, event-specific low peak, 96kbps mono MP3 encoding."
+      }
+    }
+  },
+  "runtime_contract": {
+    "normal_cut_and_prep_exclusive": true,
+    "blocked_consumes_food": false,
+    "blocked_emits_normal_slice_sound": false,
+    "event_identity": "Deduplicate by foodSessionId + unique coreId + prepStage + event sequence; blocked is once per valid blocked gesture.",
+    "cut_around_gate": "Only while pointer held AND progress increased; at most once per 135ms, with max 1 active voice.",
+    "pointerup_cancel_pause": "Stop all gestureBound sources immediately with a short <=12ms fade; do not resume stale events.",
+    "stale_missing_resource": "Drop; no pending playback or delayed replay after loading.",
+    "sfx_bus": "All sources route through the same existing SFX gain/mute controls.",
+    "music": "Reuse original BGM instance and user gain; duck coefficients never modify saved settings.",
+    "max_simultaneous_prep_sources": 2
+  },
+  "listening_status": "not_tested"
+}

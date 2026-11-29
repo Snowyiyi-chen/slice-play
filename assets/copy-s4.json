@@ -1,0 +1,245 @@
+{
+  "revision": "S4",
+  "home_english": {
+    "placement": "home_bottom_left",
+    "font": "ZRTW Spirinotes",
+    "items": [
+      {
+        "id": "home_slice_01",
+        "en": "Life’s weird. Have a slice.",
+        "zh_review_only": "生活怪怪的，来一片吧。"
+      },
+      {
+        "id": "home_slice_02",
+        "en": "A slice of life. Hold the drama.",
+        "zh_review_only": "来一份生活，别加狗血剧情。"
+      },
+      {
+        "id": "home_slice_03",
+        "en": "The universe is vast. Have a slice.",
+        "zh_review_only": "宇宙那么大，先来一片吧。"
+      },
+      {
+        "id": "home_slice_04",
+        "en": "Every slice has an inside story.",
+        "zh_review_only": "每一片，都有自己的内情。"
+      },
+      {
+        "id": "home_slice_05",
+        "en": "Slice first. Overthink later.",
+        "zh_review_only": "先切一片，想太多的事往后放。"
+      },
+      {
+        "id": "home_slice_06",
+        "en": "The plot thickens. The slice doesn’t.",
+        "zh_review_only": "剧情越来越复杂，这片倒没变厚。"
+      },
+      {
+        "id": "home_slice_07",
+        "en": "This slice has nothing to prove.",
+        "zh_review_only": "这片不需要证明自己。"
+      },
+      {
+        "id": "home_slice_08",
+        "en": "Today’s special: a slice of whatever.",
+        "zh_review_only": "今日特供：随便来一片。"
+      },
+      {
+        "id": "home_slice_09",
+        "en": "A small slice. A suspicious amount of joy.",
+        "zh_review_only": "这么一小片，快乐多得有点可疑。"
+      },
+      {
+        "id": "home_slice_10",
+        "en": "A slice of peace. Chaos sold separately.",
+        "zh_review_only": "清净来一片，混乱另算钱。"
+      },
+      {
+        "id": "home_slice_11",
+        "en": "Take life one slice at a time.",
+        "zh_review_only": "日子嘛，一片一片来。"
+      },
+      {
+        "id": "home_slice_12",
+        "en": "This slice has no five-year plan.",
+        "zh_review_only": "这片没有五年规划。"
+      },
+      {
+        "id": "home_slice_13",
+        "en": "Big feelings. Little slice.",
+        "zh_review_only": "情绪很大，先切一小片。"
+      },
+      {
+        "id": "home_slice_14",
+        "en": "A slice a day keeps… something away.",
+        "zh_review_only": "每天切一片，烦什么就赶走什么吧。"
+      },
+      {
+        "id": "home_slice_15",
+        "en": "Even a wonky slice has its place.",
+        "zh_review_only": "歪歪的一片，也有它的位置。"
+      },
+      {
+        "id": "home_slice_16",
+        "en": "The world can wait. This slice is ready.",
+        "zh_review_only": "世界可以等等，这片已经好了。"
+      },
+      {
+        "id": "home_slice_17",
+        "en": "To slice, or to overthink?",
+        "zh_review_only": "切一片，还是继续想太多？"
+      },
+      {
+        "id": "home_slice_18",
+        "en": "This slice is not a metaphor. Probably.",
+        "zh_review_only": "这片没有隐喻。大概吧。"
+      },
+      {
+        "id": "home_slice_19",
+        "en": "All roads lead to another slice.",
+        "zh_review_only": "条条大路，通向再切一片。"
+      },
+      {
+        "id": "home_slice_20",
+        "en": "A slice of nonsense, freshly made.",
+        "zh_review_only": "现做的一片胡说八道。"
+      }
+    ],
+    "count": 20
+  },
+  "chinese_flavor": {
+    "count": 13,
+    "items": [
+      {
+        "id": "cutting_zh_01",
+        "text": "随机模式会替你挑食物。至于它的品味，请自行判断。"
+      },
+      {
+        "id": "cutting_zh_02",
+        "text": "桌布不会改善刀工，但这不妨碍你认真挑选。"
+      },
+      {
+        "id": "cutting_zh_04",
+        "text": "挑一块喜欢的菜板。毕竟，接下来主要是它在承受。"
+      },
+      {
+        "id": "cutting_zh_05",
+        "text": "你可以随时停下来。胡萝卜没有别的安排。"
+      },
+      {
+        "id": "cutting_zh_06",
+        "text": "每种食物都有自己的声音。它们对被切这件事意见不一。"
+      },
+      {
+        "id": "cutting_zh_07",
+        "text": "也可以自己挑食物。我们尊重你和某些蔬菜之间的私人恩怨。"
+      },
+      {
+        "id": "cutting_zh_08",
+        "text": "刀、菜板和桌布，请在开切前选好。工作时间不接受调岗。"
+      },
+      {
+        "id": "cutting_zh_09",
+        "text": "背景音乐和切菜声可以分开调。两位都觉得自己是主角。"
+      },
+      {
+        "id": "cutting_zh_10",
+        "text": "这里允许挑食。"
+      },
+      {
+        "id": "cutting_zh_11",
+        "text": "不用赶着出餐。我们连餐厅都没有。"
+      },
+      {
+        "id": "cutting_zh_15",
+        "text": "大自然没有使用复制粘贴功能。但有些土豆看起来很可疑。"
+      },
+      {
+        "id": "cutting_zh_16",
+        "text": "这把刀的工作内容非常单一。它对此相当满意。"
+      },
+      {
+        "id": "cutting_zh_17",
+        "text": "不知道该选什么食材？随机按钮很乐意替你做决定。"
+      }
+    ],
+    "placements": [
+      "prep_bottom_left",
+      "cutting_bottom_left"
+    ],
+    "rotation": "搭配页保留原13句；切割页追加S5指定2句，独立洗牌。只在进入对应页/新一份食物抽取；下刀/拖动/换块/取核/完成/全屏/调音期间保持当前句。"
+  },
+  "removed_original_ids": [
+    "cutting_zh_03",
+    "cutting_zh_12",
+    "cutting_zh_13",
+    "cutting_zh_14"
+  ],
+  "fixed": {
+    "game_name": "SLICE",
+    "start": "开始切吧",
+    "start_subtitle": "不用赶时间，慢慢切。",
+    "random_note": "或许，你想切这个？",
+    "cloth_scroll_hint": "下面还有几块桌布",
+    "cutting_tip": "点哪儿切哪儿；拖刀选位置，点刀再切",
+    "reslice_hint": "这块还能接着切，想切哪儿就点哪儿",
+    "pit_prompt": "似乎碰到了硬角色，需要帮忙吗？",
+    "pit_decline_hint": "随时点「处理果核」叫帮手",
+    "pit_help_entry": "处理果核",
+    "pit_accept": "处理果核",
+    "pit_decline": "先不用",
+    "completion": "切好了，接下来呢？",
+    "change_food": "换种食材",
+    "move_slice_hint": "按住切下来的食物，在菜板上换个位置试试"
+  },
+  "step_defaults": {
+    "avocado_around": "顺着果核边缘，轻轻划一圈。",
+    "peach_around": "绕着桃核划一圈，让果肉一分为二。",
+    "avocado_extract": "按住果核轻轻滑动，勺子会来帮忙",
+    "peach_extract": "取出已经松开的桃核。"
+  },
+  "step_defaults_note": "S5最终文案；沿用既有累计滑动手势，不增加精确描圈或拖勺要求",
+  "old_cut_english": "归档，仅供追溯；搭配13句，切割15句",
+  "no_additional_flavor_copy": true,
+  "food_descriptions_source": "02_64种食物最终文案.json",
+  "pause": {
+    "title": "先停一小会儿",
+    "items": [
+      {
+        "text": "休息一下，也很好"
+      },
+      {
+        "text": "伸个懒腰吧"
+      },
+      {
+        "text": "不必一口气切完"
+      },
+      {
+        "text": "准备好了，我们再开始"
+      }
+    ],
+    "punctuation": "四句末尾均不加句号",
+    "event_policy_status": "S5最终四句及事件映射",
+    "event_policy": {
+      "manual": "前四句可轮换；默认休息一下，也很好",
+      "actual_background_pause": "休息一下，也很好",
+      "return_from_sound_settings": "保留同一次暂停的句子",
+      "load_error": "不用休息文案；明确失败资源与重试方式"
+    },
+    "no_forced_pause_to_show_copy": true
+  },
+  "no_dynamic_food_state_copy": true,
+  "keep_current_cut_page_technical_description": false,
+  "banned_unapproved_flavor": [
+    "这顿饭暂时只负责好听",
+    "刚才离开了一会儿，准备好再继续。"
+  ],
+  "tutorial_rules": {
+    "ordinary": "当前食物、刀已可操作时首次显示3秒",
+    "move_slice_v1": "第一片真实落稳后提示3秒，薄片也可移动",
+    "reslice_inplace_v1": "首次大块先移动提示后原地再切提示3秒；已完成不再揭示",
+    "learned": "完整可见提醒与实际操作分别记录；暂停/模态/加载/后台不消耗时间",
+    "cloth_scroll": "实际滚见后续款式才记录",
+    "pit": "第三次独立有效触核显示全文与按钮，明确响应后记忆"
+  }
+}
