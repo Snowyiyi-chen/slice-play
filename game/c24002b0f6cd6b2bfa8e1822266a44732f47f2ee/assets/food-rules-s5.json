@@ -1,0 +1,2329 @@
+{
+  "version": 5,
+  "sourceSpecification": "originals/s5-handoff/S5任务书.md#8.2",
+  "coordinateSystem": "full transformed whole-image x in [0,1]; requiredInterval length is fixed denominator; not current remaining length",
+  "unit": "fraction_of_original_required_axis_length",
+  "foods": {
+    "tomato": {
+      "defaultStep": 0.08,
+      "remnantThreshold": 0.06,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "新鲜完整番茄",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "calyx",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "natural_calyx",
+          "geometry": "overlay_tissue_only_not_entire_axis",
+          "axialBoundsAreConservative": true
+        }
+      ],
+      "state": "新鲜完整番茄",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "端部皮肉→进入籽室→中央多腔→退出籽室；蒂和蒂柄另建组织",
+      "sourceAuditNote": "Whole shows calyx on top; longitudinal gameFace is distinct from radial home face. Preserve that distinction and map only intersected seed chambers."
+    },
+    "cucumber": {
+      "defaultStep": 0.04,
+      "remnantThreshold": 0.04,
+      "requiredInterval": [
+        0.035,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.035,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "新鲜黄瓜",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "stem",
+          "start": 0,
+          "end": 0.035,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "green_fibrous_stem",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "新鲜黄瓜",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "两端渐小，中段才有充分籽腔，柄端单独剖面",
+      "sourceAuditNote": "Preserve existing green cylinder and end taper. Stem is separate optional tissue; visible sections must originate at actual cut planes."
+    },
+    "purple_onion": {
+      "defaultStep": 0.065,
+      "remnantThreshold": 0.01,
+      "requiredInterval": [
+        0.15,
+        0.93
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.15,
+          "end": 0.93,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "带自然根盘和干颈的紫洋葱",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "neck",
+          "start": 0,
+          "end": 0.15,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "dry_purple_neck",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "root",
+          "start": 0.93,
+          "end": 1,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "root_plate_and_fine_roots",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "带自然根盘和干颈的紫洋葱",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "外侧少层，中央多层，根盘和颈部不画成完整洋葱圈",
+      "sourceAuditNote": "Preserve approved 1% end-remnant appearance and real concentric rings. Dry neck and fine root tails must not force extra cuts."
+    },
+    "carrot": {
+      "defaultStep": 0.04,
+      "remnantThreshold": 0.04,
+      "requiredInterval": [
+        0.285,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.285,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "带少量叶柄和叶子的生胡萝卜",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "leaf",
+          "start": 0,
+          "end": 0.2,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "green_leaf",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "petiole",
+          "start": 0.2,
+          "end": 0.285,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "green_fibrous_petiole",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "带少量叶柄和叶子的生胡萝卜",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "细尖→根体变粗→根肩→多叶柄→叶片；一刀可产生多个叶柄小断面",
+      "sourceAuditNote": "Whole leafy end is left. Body-first cutting can proceed from right. Leaf/petiole must not sample orange root face; narrow multi-components need real alpha."
+    },
+    "lotus_root": {
+      "defaultStep": 0.05,
+      "remnantThreshold": 0.045,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "清洗后的莲藕段",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "清洗后的莲藕段",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "lotus_channels",
+      "hardCore": false,
+      "sectionSemantics": "孔洞大小与位置连续变化，藕节组织更密实；透明孔洞不填成果肉",
+      "sourceAuditNote": "Seven major air canals are real through-voids, not pigment to be globally filled. Node ends become denser."
+    },
+    "okra": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0.12,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.12,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "带柄秋葵",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "stem",
+          "start": 0,
+          "end": 0.12,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "green_fibrous_stem",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "带柄秋葵",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "seed_chambers_occupied_not_open_tubes",
+      "hardCore": false,
+      "sectionSemantics": "柄端密实，中段籽室明显，细尖逐渐收拢",
+      "sourceAuditNote": "Seeds occupy locules; green/cream chambers are not five empty transparent pipes. End stalk has fibrous tissue."
+    },
+    "yellow_pepper": {
+      "defaultStep": 0.08,
+      "remnantThreshold": 0.06,
+      "requiredInterval": [
+        0.17,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.17,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "带蒂黄甜椒",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "stem",
+          "start": 0,
+          "end": 0.17,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "green_fibrous_stem",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "带蒂黄甜椒",
+      "orientation": "side lying, stem left; fixed cut plane perpendicular to stem axis",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "finite_seed_cavity",
+      "hardCore": false,
+      "sectionSemantics": "端部果壁→空腔→局部白筋和籽座→蒂部；空腔不随意填实",
+      "sourceAuditNote": "S5 replacement whole now side-lying with stem left. Body begins around x .17; stem projects left. Actual cut face must switch to transverse multi-lobed chambers; old longitudinal gameFace cannot be reused unchanged."
+    },
+    "pumpkin": {
+      "defaultStep": 0.08,
+      "remnantThreshold": 0.055,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "小型南瓜及自然瓜柄",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "stem",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "natural_stem",
+          "geometry": "overlay_tissue_only_not_entire_axis",
+          "axialBoundsAreConservative": true
+        }
+      ],
+      "state": "小型南瓜及自然瓜柄",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "finite_seed_cavity",
+      "hardCore": false,
+      "sectionSemantics": "边缘实体→中部瓤籽腔→边缘实体；瓜柄另建纤维剖面",
+      "sourceAuditNote": "Natural stem overlays body in current top view; treat its connected green/brown tissue separately rather than painting orange flesh into it."
+    },
+    "eggplant": {
+      "defaultStep": 0.05,
+      "remnantThreshold": 0.045,
+      "requiredInterval": [
+        0.28,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.28,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "带萼和柄的生茄子",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "stem",
+          "start": 0,
+          "end": 0.1,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "green_fibrous_stem",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "calyx",
+          "start": 0.1,
+          "end": 0.28,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "green_calyx",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "带萼和柄的生茄子",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "柄萼→根部浅肉→膨大果体及不均匀细籽→端部",
+      "sourceAuditNote": "Preserve enjoyable cuttable green stem/calyx as optional. Source green tissue needs its own material, never pale flesh everywhere."
+    },
+    "purple_sweet_potato": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "生紫薯",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "生紫薯",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "两端收窄，中部较大，纹理固定在原薯体坐标",
+      "sourceAuditNote": "Keep tapered irregular root and purple fibers; thin roots do not control completion."
+    },
+    "beetroot": {
+      "defaultStep": 0.07,
+      "remnantThreshold": 0.06,
+      "requiredInterval": [
+        0.47,
+        0.83
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.47,
+          "end": 0.83,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "带少量叶柄、叶与细根的甜菜根",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "leaf",
+          "start": 0,
+          "end": 0.32,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "green_leaf",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "petiole",
+          "start": 0.32,
+          "end": 0.47,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "red_green_petiole",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "root",
+          "start": 0.83,
+          "end": 1,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "fine_beet_root",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "带少量叶柄、叶与细根的甜菜根",
+      "orientation": "whole rotation 0 degrees; whole x-flipped; leafy end left",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": true
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "细根→根体环纹→根肩→分叉叶柄→叶片；枝叶空隙保持透明",
+      "sourceAuditNote": "Current leaf group is right. Flip complete proxy horizontally, including tissue/mass/component profiles; required root body then lies x .47-.83."
+    },
+    "corn": {
+      "defaultStep": 0.07,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "去苞叶玉米段",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "去苞叶玉米段",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "尖端籽粒变少，中段籽粒环与穗轴明显，穗轴密度与果肉不同",
+      "sourceAuditNote": "Corn kernels AND cob are required cuttable structure. Do not exclude central cob just because it is a core."
+    },
+    "cabbage": {
+      "defaultStep": 0.07,
+      "remnantThreshold": 0.055,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "完整小包菜",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "完整小包菜",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "边缘薄叶→多层叶片→局部粗叶脉和根部→退出叶层",
+      "sourceAuditNote": "Leaf laminae and tender central stalk both remain required. Preserve real lamination, not generic hollow fruit."
+    },
+    "shiitake": {
+      "defaultStep": 0.1,
+      "remnantThreshold": 0.07,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "cap",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "去柄新鲜香菇菌盖",
+          "geometry": "continuous_shallow_cap_dome_with_gills_underside"
+        }
+      ],
+      "state": "去柄新鲜香菇菌盖",
+      "orientation": "stem completely removed; cap up, gills down, cap rim resting flat on the board",
+      "cutAxis": "world-X normal YZ planes through a shallow cap dome",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "无菌柄；边缘较浅弧片、中央较高宽弧；棕色薄皮、浅色菌肉与下沿细密菌褶随真实交点变化",
+      "sourceAuditNote": "Latest user requirement supersedes side-lying whole mushroom. Whole/home/picker/game assets all cap-only; no old T-shaped face and no stem solid."
+    },
+    "kiwi": {
+      "defaultStep": 0.1,
+      "remnantThreshold": 0.07,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "完整猕猴桃",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "dry_flower_scar",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "natural_dry_flower_scar",
+          "geometry": "overlay_tissue_only_not_entire_axis",
+          "axialBoundsAreConservative": true
+        }
+      ],
+      "state": "完整猕猴桃",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "外端少籽，中段籽环和芯明显，避免每片相同星芒",
+      "sourceAuditNote": "Seed ring becomes smaller near ends and is local to central flesh; no full star on every slice."
+    },
+    "dragonfruit": {
+      "defaultStep": 0.08,
+      "remnantThreshold": 0.06,
+      "requiredInterval": [
+        0.2,
+        0.82
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.2,
+          "end": 0.82,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "带自然鳞片的白心火龙果",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "bract",
+          "start": 0,
+          "end": 0.2,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "pink_green_bract",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "bract",
+          "start": 0.82,
+          "end": 1,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "pink_green_bract",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "带自然鳞片的白心火龙果",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "端部皮占比高，中段白肉与黑籽；外部鳞片另判几何",
+      "sourceAuditNote": "White flesh and embedded black seeds are solid. Pink/green bracts remain connected to their rind; bracts do not require individual cutting."
+    },
+    "apple": {
+      "defaultStep": 0.08,
+      "remnantThreshold": 0.06,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "带柄苹果",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "stem",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "natural_stem",
+          "geometry": "overlay_tissue_only_not_entire_axis",
+          "axialBoundsAreConservative": true
+        }
+      ],
+      "state": "带柄苹果",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "固定切向对齐剖面；边缘无完整核，只有进入籽室后出现对应籽与核组织",
+      "sourceAuditNote": "Longitudinal gameFace versus radial home face intentional. Only planes entering real central seed chamber show seeds; no hard-core blocking."
+    },
+    "orange": {
+      "defaultStep": 0.1,
+      "remnantThreshold": 0.07,
+      "requiredInterval": [
+        0.03,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.03,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "完整橙子",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "stem",
+          "start": 0,
+          "end": 0.03,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "short_green_stem",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "完整橙子",
+      "orientation": "side lying, stem left; fixed cut plane perpendicular to stem axis",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "端片白瓤占比高，中段瓣室充分；切向必须能得到目标放射结构",
+      "sourceAuditNote": "S5 replacement whole now stem-left. With fixed vertical plane perpendicular to stem axis use transverse radial face, not old longitudinal gameFace."
+    },
+    "watermelon": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.045,
+      "requiredInterval": [
+        0.07,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.07,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "小型完整西瓜及自然短瓜柄",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "stem",
+          "start": 0,
+          "end": 0.07,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "green_fibrous_stem",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "小型完整西瓜及自然短瓜柄",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "边缘皮瓤→红肉和局部籽带→另一端；种子不能每片复制整齐一圈",
+      "sourceAuditNote": "Retain large fruit scale, finite seed distribution and rind. Stem optional, no universal identical seed ring on all cuts."
+    },
+    "avocado": {
+      "defaultStep": 0.08,
+      "remnantThreshold": 0.06,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "成熟牛油果，保留硬核",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "pit",
+          "start": 0.385,
+          "end": 0.835,
+          "cuttable": false,
+          "required": false,
+          "movable": false,
+          "material": "single_hard_stone",
+          "geometry": "finite_ellipsoid_shared_pit_geometry",
+          "requiresExtraction": true
+        }
+      ],
+      "state": "成熟牛油果，保留硬核",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "pit_cavity_only_after_removal",
+      "hardCore": true,
+      "sectionSemantics": "偏侧可切，中央切面触核受阻；取核后沿原三维核腔截出不同大小凹口",
+      "sourceAuditNote": "Whole already horizontal. Keep finite hard pit with one identity; transverse cuts must not paste longitudinal pear-shaped half face."
+    },
+    "fig": {
+      "defaultStep": 0.1,
+      "remnantThreshold": 0.075,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "成熟无花果及自然果柄",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "stem",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "natural_stem",
+          "geometry": "overlay_tissue_only_not_entire_axis",
+          "axialBoundsAreConservative": true
+        }
+      ],
+      "state": "成熟无花果及自然果柄",
+      "orientation": "whole rotation 90 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 1.5707963267948966,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "端部少内部结构，中段花序丰富，组织随原果体位置变化",
+      "sourceAuditNote": "Current model rotates horizontal source to stem-up to permit longitudinal cuts. Keep actual fruit-axis/face agreement rather than forcing horizontal transverse and keeping pear face."
+    },
+    "strawberry": {
+      "defaultStep": 0.12,
+      "remnantThreshold": 0.08,
+      "requiredInterval": [
+        0.19,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.19,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "带萼草莓",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "calyx",
+          "start": 0,
+          "end": 0.19,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "green_calyx_and_short_stem",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "带萼草莓",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "萼和柄→根肩→红肉白芯→细尖；外部种子不在内部成黑籽环",
+      "sourceAuditNote": "Horizontal berry points right; calyx left optional. Interior seeds are not black kiwi-like rings; white core local."
+    },
+    "starfruit": {
+      "defaultStep": 0.05,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "完整杨桃",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "完整杨桃",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "切面星形随两端渐小，中段最大，籽仅在实际籽区出现",
+      "sourceAuditNote": "Five ridges form real star section. End and middle stars differ in size; isolated seed regions vary by plane."
+    },
+    "pineapple": {
+      "defaultStep": 0.05,
+      "remnantThreshold": 0.04,
+      "requiredInterval": [
+        0.235,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.235,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "保留冠叶的小菠萝",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "crown_leaf",
+          "start": 0,
+          "end": 0.235,
+          "cuttable": false,
+          "required": false,
+          "movable": true,
+          "material": "multiple_fibrous_crown_leaves",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "保留冠叶的小菠萝",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "果体与冠叶分别建模；果芯为可切纤维组织，叶片为多片断面",
+      "sourceAuditNote": "Crown left not individually sliceable, remains intact. Fibrous fruit core remains cuttable, no hard-pit blocker."
+    },
+    "salmon": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "去骨三文鱼柳，生鲜状态",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "去骨三文鱼柳，生鲜状态",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "由鱼柳真实形状决定面积和脂纹变化；去骨预设完整且不显示骨被切碎",
+      "sourceAuditNote": "Raw boneless fillet state; fixed muscle/fat lines vary with source section. Do not add cooked flakes or new bones."
+    },
+    "boiled_egg": {
+      "defaultStep": 0.12,
+      "remnantThreshold": 0.08,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "去壳全熟鸡蛋",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "去壳全熟鸡蛋",
+      "orientation": "whole rotation 90 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 1.5707963267948966,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "两端主要蛋白，进入蛋黄体积才出现黄心，离开后回到蛋白",
+      "sourceAuditNote": "Peeled fully cooked whole and yolk volume are solid. Existing inserted yolk may create white-ring transparency in renderer; source-alpha inspection does not validate volume closure."
+    },
+    "beef_shank": {
+      "defaultStep": 0.05,
+      "remnantThreshold": 0.045,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "熟制去骨牛腱，校准完整外形",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "熟制去骨牛腱，校准完整外形",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "完整外形、外表颜色和熟肉切面一致，筋膜分布沿原肉块连续变化",
+      "sourceAuditNote": "Cooked boneless shank. Retain brown flesh and fixed fascia, not raw red beef or duplicate identical muscle knots at every plane."
+    },
+    "century_egg": {
+      "defaultStep": 0.12,
+      "remnantThreshold": 0.08,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "去壳皮蛋",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "去壳皮蛋",
+      "orientation": "whole rotation 90 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 1.5707963267948966,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "两端蛋白，中部才出现灰绿/深色蛋黄；松花位置和透明层真实",
+      "sourceAuditNote": "Peeled egg is oval, not a sphere. Finite yolk centrally; translucent albumen still has occupied geometry, not board holes."
+    },
+    "toast": {
+      "defaultStep": 0.07,
+      "remnantThreshold": 0.045,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "完整普通吐司面包",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "完整普通吐司面包",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "端片外皮占比高，内片气孔稳定但不复制同一张孔洞图",
+      "sourceAuditNote": "Ordinary bread loaf. Crumb pores are texture/finite air pockets; outer crust must stay joined, no croissant-style lifted spikes."
+    },
+    "swiss_roll": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.045,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "奶油蛋糕卷",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "奶油蛋糕卷",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "卷轴横放，切位进入不同局部气孔与奶油层，保持卷层连续",
+      "sourceAuditNote": "Long axis horizontal, cream spiral section faces perpendicular to roll axis. Keep original layers and finite crumb pores."
+    },
+    "cheese": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "原有黄色带孔固体奶酪",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "原有黄色带孔固体奶酪",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "finite_cheese_pores",
+      "hardCore": false,
+      "sectionSemantics": "孔洞有三维位置和有限延伸，切位变化不会始终完整同孔",
+      "sourceAuditNote": "Real bounded cheese holes vary with source plane and depth. Retain block straight edges instead of rounding everything."
+    },
+    "tofu": {
+      "defaultStep": 0.08,
+      "remnantThreshold": 0.06,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "原有白色成型豆腐",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "原有白色成型豆腐",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "整体大小与局部孔隙自然，轻切后边缘可有微小缺口",
+      "sourceAuditNote": "Solid white formed tofu, with only fine texture pores. Current source opaque shape does not excuse skin/face seam errors in swept volume."
+    },
+    "nougat": {
+      "defaultStep": 0.05,
+      "remnantThreshold": 0.045,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "室温可切牛轧糖条",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "室温可切牛轧糖条",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "只在刀平面与坚果相交时露坚果，原粒分布固定，不能每片全是完整坚果",
+      "sourceAuditNote": "Whole nuts have fixed finite positions; only intersected nuts visible in each cut. No complete duplicated nut arrangement per slice."
+    },
+    "taro": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "清洗后的生芋头",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "清洗后的生芋头",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "端部面积较小，纤维位置锚定原体积，原皮与切面配色一致",
+      "sourceAuditNote": "Irregular root and purple fibers remain attached. Fibers pigment, not transparent gouges."
+    },
+    "red_bean_mochi": {
+      "defaultStep": 0.12,
+      "remnantThreshold": 0.08,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "成型红豆麻薯",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "成型红豆麻薯",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "外侧仅糯皮，切入馅区后出现对应馅量，切片有限粘连",
+      "sourceAuditNote": "Finite bean filling inside opaque mochi skin; outer cuts need little/no central filling. Beans not rigid blocking pits."
+    },
+    "latiao": {
+      "defaultStep": 0.04,
+      "remnantThreshold": 0.04,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "原有粗条辣条",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "原有粗条辣条",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "纹理和孔隙沿条体连续，不生成不存在的整粒夹心",
+      "sourceAuditNote": "Long spicy fibrous strip; pores and fibers remain source anchored. No invented filled center."
+    },
+    "lemon": {
+      "defaultStep": 0.08,
+      "remnantThreshold": 0.07,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "完整柠檬",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "完整柠檬",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "端片多皮瓤，中央瓣室完整，少量种子按实际位置出现",
+      "sourceAuditNote": "Stem axis horizontal and existing radial citrus section agree; rind/pith enlarge relative to pulp at end cuts."
+    },
+    "pomegranate": {
+      "defaultStep": 0.08,
+      "remnantThreshold": 0.06,
+      "requiredInterval": [
+        0.12,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.12,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "完整石榴及自然花萼冠",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "calyx",
+          "start": 0,
+          "end": 0.12,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "dry_floral_crown",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "完整石榴及自然花萼冠",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "端片皮膜多，中段多个不规则籽室；籽粒不是整张剖面贴满",
+      "sourceAuditNote": "Dry floral crown optional, membranes and arils inside solid rind. No one undifferentiated red cavity or repeated whole seeds everywhere."
+    },
+    "papaya": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.045,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "成熟木瓜",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "成熟木瓜",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "finite_seed_cavity",
+      "hardCore": false,
+      "sectionSemantics": "边缘实体，中部逐渐进入种子腔，种子分布有体积与空隙",
+      "sourceAuditNote": "Finite central seed cavity and black seeds; outside cavity ranges are solid orange flesh."
+    },
+    "peach": {
+      "defaultStep": 0.09,
+      "remnantThreshold": 0.065,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "成熟离核蜜桃",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "pit",
+          "start": 0.29500000000000004,
+          "end": 0.705,
+          "cuttable": false,
+          "required": false,
+          "movable": false,
+          "material": "single_hard_stone",
+          "geometry": "finite_ellipsoid_shared_pit_geometry",
+          "requiresExtraction": true
+        }
+      ],
+      "state": "成熟离核蜜桃",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "pit_cavity_only_after_removal",
+      "hardCore": true,
+      "sectionSemantics": "边缘正常切，中央硬核受阻；去核后凹口随切位变化，红色纤维仅局部残留",
+      "sourceAuditNote": "Finite single stone, actual connection until released. No rectangular flesh base over stone or identical regular half-circle cavity at every cut."
+    },
+    "melon": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.045,
+      "requiredInterval": [
+        0.07,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.07,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "完整小甜瓜及短瓜柄",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "stem",
+          "start": 0,
+          "end": 0.07,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "green_fibrous_stem",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "完整网纹哈密瓜，橙色脆肉与有限中央籽瓤腔",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "finite_seed_cavity",
+      "hardCore": false,
+      "sectionSemantics": "端部多实体，中段逐渐露籽瓤，瓜柄另有纤维剖面",
+      "sourceAuditNote": "Retain S4 orange-flesh Hami melon art and bounded center seed mass; stem optional. Existing source differs intentionally from older green melon."
+    },
+    "garlic": {
+      "defaultStep": 0.08,
+      "remnantThreshold": 0.065,
+      "requiredInterval": [
+        0.045,
+        0.74
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.045,
+          "end": 0.74,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "带自然根盘和短颈的蒜头",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "root",
+          "start": 0,
+          "end": 0.045,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "root_plate_and_fine_roots",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "neck",
+          "start": 0.74,
+          "end": 1,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "dry_garlic_neck",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "带自然根盘和短颈的蒜头",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "各蒜瓣有独立体积，断面瓣数随切位变化，根盘颈部单独生成",
+      "sourceAuditNote": "Cloves, basal plate and dry neck distinct; fine roots/dry neck optional, edible cloves required. Inter-clove exterior gaps are not filled by a rectangle."
+    },
+    "ginger": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.055,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "清洗后的分叉姜块",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "清洗后的分叉姜块",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "exterior_interbranch_gaps",
+      "hardCore": false,
+      "sectionSemantics": "按真实分叉产生多个实体断面，空气区无切片或组织",
+      "sourceAuditNote": "Multiple branch cross-sections from alpha islands; air between branches remains exterior. No generic circular flesh spanning gaps."
+    },
+    "celery": {
+      "defaultStep": 0.04,
+      "remnantThreshold": 0.04,
+      "requiredInterval": [
+        0.22,
+        0.985
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.22,
+          "end": 0.985,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "带叶芹菜段",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "leaf",
+          "start": 0,
+          "end": 0.18,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "green_leaf",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "petiole",
+          "start": 0.18,
+          "end": 0.22,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "fine_green_petiole",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "base",
+          "start": 0.985,
+          "end": 1,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "trimmed_stalk_base",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "带叶芹菜段",
+      "orientation": "whole rotation 0 degrees; whole x-flipped; leafy end left",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": true
+      },
+      "voids": "open_stalk_groove_and_leaf_gaps",
+      "hardCore": false,
+      "sectionSemantics": "柄到叶的真实过渡，多叶片断面保持间隙和薄度",
+      "sourceAuditNote": "Current leaves right; flip whole geometry and profiles to leaf-left for default body-first. Petiole groove is open shape, not a full circular hollow tube."
+    },
+    "red_chili": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0.23,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0.23,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "带柄小米椒",
+          "geometry": "source_alpha_components"
+        },
+        {
+          "type": "stem",
+          "start": 0,
+          "end": 0.23,
+          "cuttable": true,
+          "required": false,
+          "movable": true,
+          "material": "green_fibrous_stem",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "带柄小米椒",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "柄→根部→中部空腔和籽→细尖，细籽为可切组织",
+      "sourceAuditNote": "Green stem left, tapered pepper right. Wall/white seeds differ from stem tissue; thin red alpha edge sampling needs closure."
+    },
+    "bamboo_shoot": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "原有竹笋，固定生鲜形态",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "去皮鲜竹笋，可切状态，长轴横放",
+      "orientation": "peeled shoot horizontal, tip right; fixed transverse cutting plane",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "笋尖、笋节与基部截面不同，笋衣若可见也建可切组织",
+      "sourceAuditNote": "S5 source replacement is peeled shoot lying horizontally, tip right. Cancel old -90-degree model rotation. New transverse source assets/foods-s5/bamboo_shoot_transverse.webp gives solid fibrous oval rather than old longitudinal triangle; actual gameFace integration still needs verification."
+    },
+    "filled_chocolate": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "固体夹心巧克力块",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "固体夹心巧克力块",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "外缘巧克力多，进入夹心区域后才露馅，按切位保留壳厚",
+      "sourceAuditNote": "Preserve correct block geometry, hard shell and finite filling. Straight edges are expected; remove sampling seams rather than round blocks."
+    },
+    "mille_crepe": {
+      "defaultStep": 0.09,
+      "remnantThreshold": 0.01,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "成型冷藏千层蛋糕",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "成型冷藏千层蛋糕",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "层厚自然、各层连续，切位变化保留对应外形，不压成橡皮",
+      "sourceAuditNote": "Preserve approved 1% ending and layered rectangular cut. No elastic compression or crust flakes."
+    },
+    "shrimp": {
+      "defaultStep": 0.12,
+      "remnantThreshold": 0.08,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "熟制去壳去肠线虾仁，上弓形∩、开口朝下横向放置",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "熟制去壳去肠线虾仁，上弓形∩、开口朝下横向放置",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "exterior_arch_gap",
+      "hardCore": false,
+      "sectionSemantics": "水平主轴上弓形∩；竖向刀面逐段截断肌节，保留真实透明空隙",
+      "sourceAuditNote": "Cooked peeled pink shrimp, upper arch ∩ opening down. Muscle intersections can be multiple islands; no gray raw shrimp or rigid shell."
+    },
+    "luncheon_meat": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "熟制原味午餐肉块",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "熟制原味午餐肉块",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "剖面随固定原坐标切位改变；按实际轮廓和组织相交绘制",
+      "sourceAuditNote": "Cooked pink meat block. Keep proper straight edges and fixed small inclusions; not roundball sections."
+    },
+    "chicken_breast": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "去骨去皮鸡胸肉，生鲜状态",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "去骨去皮鸡胸肉，生鲜状态",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "厚端至薄端，纹理沿肌束方向连续，中心结构不套熟牛腱筋花",
+      "sourceAuditNote": "Raw boneless skinless fillet. Muscle occupies edge all the way to skin surface; board-colored seam is renderer defect, not legitimate transparent flesh."
+    },
+    "pork_belly": {
+      "defaultStep": 0.05,
+      "remnantThreshold": 0.045,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "去骨带皮五花肉条，生鲜状态",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "去骨带皮五花肉条，生鲜状态",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "层间厚度自然，切面对应皮脂肉实际位置，避免每层等宽",
+      "sourceAuditNote": "Raw boneless skin-fat-meat strata. Sections intersect actual layer depth, not equal-width graphic stripes everywhere."
+    },
+    "mackerel": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "带皮去骨鲭鱼柳，生鲜状态",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "带皮去骨鲭鱼柳，生鲜状态",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "鱼柳沿长向放稳，逐段切面展示对应皮肉比例；模型采用完整去骨预设",
+      "sourceAuditNote": "Raw skin-on boneless fillet. Skin and flesh match cut axis; no new skeleton or bones."
+    },
+    "fish_ball": {
+      "defaultStep": 0.15,
+      "remnantThreshold": 0.1,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "普通实心熟鱼丸",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "普通实心熟鱼丸",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "小端片→中央较大切面→另一端渐小，内部无未指定的夹心",
+      "sourceAuditNote": "Solid cooked fish ball. Fine pores are texture, no invented filling or transparent central hole."
+    },
+    "beef_ball": {
+      "defaultStep": 0.15,
+      "remnantThreshold": 0.1,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "普通实心熟牛肉丸",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "普通实心熟牛肉丸",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "按球体切位改变面积，肉粒分布固定，断面与鱼丸区分",
+      "sourceAuditNote": "Solid cooked beef ball. Fixed meat granules and central section size follow sphere; no transparent center."
+    },
+    "spiced_tofu_dry": {
+      "defaultStep": 0.08,
+      "remnantThreshold": 0.06,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "五香成型豆干",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "五香成型豆干",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "边角与中段面积不同，外皮厚度自然，整体有厚度",
+      "sourceAuditNote": "Dense tofu with thin brown outer skin. Preserve straight block edge; investigate alpha atlas and sampling for staircase artifacts."
+    },
+    "tofu_puff": {
+      "defaultStep": 0.12,
+      "remnantThreshold": 0.09,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "金黄油豆腐泡",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "金黄油豆腐泡",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "irregular_connected_pores",
+      "hardCore": false,
+      "sectionSemantics": "外侧皮层→不均匀疏松内里→外皮，孔洞保留真实体积",
+      "sourceAuditNote": "Fried shell and irregular porous inner network. Pores are real small connected spaces; no detached shell ring surrounding empty board."
+    },
+    "milk_pudding": {
+      "defaultStep": 0.08,
+      "remnantThreshold": 0.06,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "冷藏成型、可切块的牛奶冻",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "冷藏成型、可切块的牛奶冻",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "横向圆角长方奶冻；端部较小、中段为真实圆角长方断面",
+      "sourceAuditNote": "Chilled cuttable rounded rectangular pudding. Solid milk interior and edge continuous, no hollow center."
+    },
+    "camembert": {
+      "defaultStep": 0.08,
+      "remnantThreshold": 0.06,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "冷藏可切的白霉奶酪轮",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "冷藏可切的白霉奶酪轮",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "剖面随固定原坐标切位改变；按实际轮廓和组织相交绘制",
+      "sourceAuditNote": "Chilled soft cheese wheel with white rind. Cutting side section must use finite cylinder thickness, not copy wheel-size rectangle."
+    },
+    "mozzarella_ball": {
+      "defaultStep": 0.12,
+      "remnantThreshold": 0.09,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "冷藏新鲜马苏里拉乳酪球",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "冷藏新鲜马苏里拉乳酪球",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "两端小、中部大，切面仅有限轻粘连，按冷藏新鲜状态表现",
+      "sourceAuditNote": "Chilled fresh cheese ball. White fiber texture is solid, slight adhesion okay; no void ring."
+    },
+    "blue_cheese": {
+      "defaultStep": 0.07,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "可切的蓝纹奶酪小楔块",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "可切的蓝纹奶酪小楔块",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "local_cheese_pores",
+      "hardCore": false,
+      "sectionSemantics": "蓝纹固定在原体积内，局部孔隙和易碎边按切位变化",
+      "sourceAuditNote": "Small wedge of cheese. Blue mold veins are pigment/finite local pores, not all blue pixels as transparent holes."
+    },
+    "butter": {
+      "defaultStep": 0.06,
+      "remnantThreshold": 0.05,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "冷藏黄油块",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "冷藏黄油块",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "边角和中段尺寸对应实体，表面仅少量刀痕，保持冷藏状态",
+      "sourceAuditNote": "Cold butter block. Dense opaque material with small knife marks; no melted deformation or elastic spring."
+    },
+    "croissant": {
+      "defaultStep": 0.08,
+      "remnantThreshold": 0.06,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "烤好并放凉的可颂",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "烤好并放凉的可颂",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "laminated_air_pockets_and_exterior_arch",
+      "hardCore": false,
+      "sectionSemantics": "上弓形∩，开口朝下、横向主轴、严格俯视",
+      "sourceAuditNote": "Upper arch ∩ fixed. Preserve few accepted flaky laminae and real air pockets; no sharp invented spikes or all layers disconnected."
+    },
+    "macaron": {
+      "defaultStep": 0.15,
+      "remnantThreshold": 0.1,
+      "requiredInterval": [
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "type": "body",
+          "start": 0,
+          "end": 1,
+          "cuttable": true,
+          "required": true,
+          "movable": true,
+          "material": "成型夹心马卡龙",
+          "geometry": "source_alpha_components"
+        }
+      ],
+      "state": "成型夹心马卡龙",
+      "orientation": "whole rotation 0 degrees; retain current source orientation",
+      "cutAxis": "original-x",
+      "displayTransform": {
+        "rotation": 0,
+        "flipX": false
+      },
+      "voids": "none",
+      "hardCore": false,
+      "sectionSemantics": "靠边壳占比高，进入中央才显示完整夹心层，保留薄壳厚度",
+      "sourceAuditNote": "Filled cookie sandwich. Source shell/cream are illustrated, but game section is more finely speckled; verify renderer scale before repaint. Continuous shell/cream volume needed."
+    }
+  }
+}
